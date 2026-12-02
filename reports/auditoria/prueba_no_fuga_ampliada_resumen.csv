@@ -1,0 +1,9 @@
+PRUEBA,CASOS,CON_FUGA,CONTROL_POSITIVO_SIN_CAMBIO
+"27.1 predictores operativos, 12 variables alteradas desde la emisión",20,0,0
+27.1 hora objetivo alterada: columnas operativas / diagnósticas,20,0,0
+27.2 climatología (6 pliegues-horizontes),6,0,0
+27.2 modelo estadístico (2 pliegues),2,0,0
+27.2 LightGBM (2 pliegues),2,0,0
+27.3 residuos de calibración horarios y diarios,8,0,0
+27.3 probabilidad diaria,8,0,0
+27.3 ACI con retraso de k días,4,0,0

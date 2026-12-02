@@ -1,0 +1,16 @@
+VARIABLE,URL,ARCHIVO,ESTADO,FECHA_DESCARGA,TAMANO_BYTES,SHA256
+CO,https://datosambiente.quito.gob.ec/datos/CO.rar,CO.rar,reutilizado,2026-10-17 11:51:03,9359183,82d1b61aee2efd4ae7f407cba84a141d9da2ae5011c44d82951225c3f746fd0c
+DIR,https://datosambiente.quito.gob.ec/datos/DIR.rar,DIR.rar,reutilizado,2026-10-17 11:53:35,12143482,e822cea4ba9be0e2dcf1479e0e3e3f5828e969c9c295fee371d8b8a1e3c13d73
+HUM,https://datosambiente.quito.gob.ec/datos/HUM.rar,HUM.rar,reutilizado,2026-10-17 11:56:07,11202638,67593fd765e99baf0657f917a6154f966f8470c712d71747d20fdcac28f7f0f4
+IUV,https://datosambiente.quito.gob.ec/datos/IUV.rar,IUV.rar,reutilizado,2026-10-17 11:56:23,1107075,93a9ca9a73c942ca30c73bbab6b427e9cca3c11aeb90e3a32877129d614942c3
+LLU,https://datosambiente.quito.gob.ec/datos/LLU.rar,LLU.rar,reutilizado,2026-10-17 11:56:46,5720037,f7b59a16649e2c5292602393a7dc4418957e918eb3caa2a7d1742e47bb40c850
+NO2,https://datosambiente.quito.gob.ec/datos/NO2.rar,NO2.rar,reutilizado,2026-10-17 11:59:05,10314765,70f5faedb44a6a2604cd70183647da644da98ca911e747fad9c0562ea0a01eec
+O3,https://datosambiente.quito.gob.ec/datos/O3.rar,O3.rar,reutilizado,2026-10-17 11:59:36,12187484,4c28e660a50e4291179747aaa77f4c17aa048abbc4a13a15f39c0caab97af22c
+PM10,https://datosambiente.quito.gob.ec/datos/PM10.rar,PM10.rar,reutilizado,2026-10-17 12:00:02,5177955,631f3c739b7fb837b30dbddebdca068c42baef4e553066f63b738ee6774b6a9a
+PM2.5,https://datosambiente.quito.gob.ec/datos/PM2.5.rar,PM2.5.rar,reutilizado,2026-10-17 12:00:19,10197132,f8ff5b9c7add7cc2767b12003f7bca2b50ba12e2d2a6bb2fe539e9f297094245
+PRE,https://datosambiente.quito.gob.ec/datos/PRE.rar,PRE.rar,reutilizado,2026-10-17 12:00:41,10661710,023957294e77547e6bef3cfc03372f7d683036cf5ab32675365e9b30bdaae4ea
+RS,https://datosambiente.quito.gob.ec/datos/RS.rar,RS.rar,reutilizado,2026-10-17 12:00:52,8200565,63666dc504985691f15600f06ea159bdcc0591ea38eee08c7a752bf5ed9c4f34
+SO2,https://datosambiente.quito.gob.ec/datos/SO2.rar,SO2.rar,reutilizado,2026-10-17 12:01:30,11309248,c3d86d2f4e355e31fee1b46f59f07bc48eb9cca46645546c1b4b0d5717f6f085
+TMP,https://datosambiente.quito.gob.ec/datos/TMP.rar,TMP.rar,reutilizado,2026-10-17 12:02:28,10759319,dc3dcf90d6670ef209865ccbb42159db1593537d12094fd93db1882a3c09e2ee
+VEL,https://datosambiente.quito.gob.ec/datos/VEL.rar,VEL.rar,reutilizado,2026-10-17 12:03:10,9916607,a2d5433857eb113b212fb0f1cb0c76e479b7347b4e998f5c39492a696260231a
+DOCUMENTO_QAQC,https://datosambiente.quito.gob.ec/datos/Marco_QAQC_REMMAQ.pdf,Marco_QAQC_REMMAQ.pdf,reutilizado,2026-10-17 12:03:17,658271,fae0d4507095a4875180665ee74eb34fc8625394e26211339c5014309120704f

@@ -1,0 +1,47 @@
+METRICA,HORIZONTE,SENTIDO,N_VALORES_VALIDACION,VALIDACION,VALIDACION_MINIMO,VALIDACION_MAXIMO,PRUEBA_2025,DIFERENCIA,FUERA_DEL_RANGO_VALIDACION,EMPEORA_EN_2025
+MAE Persistencia,D+1 (24 h),informativo,3,8.92561,8.78528,9.07894,7.90573,-1.01989,True,
+MAE Climatología,D+1 (24 h),informativo,3,7.2281,7.18612,7.29514,6.38497,-0.84313,True,
+MAE HGB sección 17,D+1 (24 h),menor_es_mejor,3,6.98682,6.82031,7.10555,5.89971,-1.08711,True,False
+MAE Estadístico (regresión lineal),D+1 (24 h),menor_es_mejor,3,7.01448,6.87177,7.20496,6.13554,-0.87894,True,False
+MAE LightGBM operativo (principal),D+1 (24 h),menor_es_mejor,3,6.97137,6.80986,7.08391,5.90084,-1.07053,True,False
+MAE LightGBM diagnóstico (no operativo),D+1 (24 h),menor_es_mejor,3,6.24914,6.09027,6.3943,5.20113,-1.04801,True,False
+Mejora puntual del MAE de LightGBM sobre la persistencia (%),D+1 (24 h),mayor_es_mejor,3,21.88568,20.08974,23.59308,25.35992,3.47424,True,False
+Mejora P10 del MAE de LightGBM sobre la persistencia (%),D+1 (24 h),mayor_es_mejor,3,20.27266,17.86136,22.70731,24.00553,3.73288,True,False
+Mejora puntual del MAE de LightGBM sobre la climatología (%),D+1 (24 h),mayor_es_mejor,3,3.54923,1.42229,5.45847,7.58235,4.03313,True,False
+Mejora P10 del MAE de LightGBM sobre la climatología (%),D+1 (24 h),mayor_es_mejor,3,2.33887,0.32757,3.95052,6.0907,3.75183,True,False
+"Pérdida del diagnóstico al operativo (MAE, µg/m3)",D+1 (24 h),informativo,3,0.72223,0.68961,0.75748,0.69971,-0.02252,False,
+Cobertura del ACI al 90 %,D+1 (24 h),cerca_de_nominal,1,0.90447,0.90447,0.90447,0.92449,0.02002,True,True
+Amplitud media del ACI (µg/m3),D+1 (24 h),informativo,1,27.11518,27.11518,27.11518,24.53557,-2.57961,True,
+Brier del modelo para 15 µg/m3,D+1 (24 h),menor_es_mejor,1,0.2344,0.2344,0.2344,0.19841,-0.03599,True,False
+BSS frente a la climatología para 15 µg/m3,D+1 (24 h),mayor_es_mejor,1,0.07757,0.07757,0.07757,0.08649,0.00893,True,False
+BSS frente a la persistencia para 15 µg/m3,D+1 (24 h),mayor_es_mejor,1,0.37247,0.37247,0.37247,0.45023,0.07776,True,False
+F1 del modelo para 15 µg/m3,D+1 (24 h),mayor_es_mejor,1,0.66846,0.66846,0.66846,0.5814,-0.08706,True,True
+F1 de la persistencia para 15 µg/m3,D+1 (24 h),informativo,1,0.61033,0.61033,0.61033,0.46352,-0.14681,True,
+Precisión del modelo para 15 µg/m3,D+1 (24 h),informativo,1,0.58539,0.58539,0.58539,0.52817,-0.05723,True,
+Exhaustividad del modelo para 15 µg/m3,D+1 (24 h),informativo,1,0.779,0.779,0.779,0.64655,-0.13245,True,
+Brier del modelo para 25 µg/m3,D+1 (24 h),menor_es_mejor,1,0.03749,0.03749,0.03749,0.01037,-0.02713,True,False
+BSS frente a la climatología para 25 µg/m3,D+1 (24 h),mayor_es_mejor,1,-0.02523,-0.02523,-0.02523,-0.02419,0.00104,True,False
+BSS frente a la persistencia para 25 µg/m3,D+1 (24 h),mayor_es_mejor,1,0.32619,0.32619,0.32619,0.39873,0.07254,True,False
+MAE Persistencia,D+2 (48 h),informativo,3,9.26118,9.17585,9.41745,8.07438,-1.1868,True,
+MAE Climatología,D+2 (48 h),informativo,3,7.22256,7.17326,7.2962,6.3698,-0.85275,True,
+MAE HGB sección 17,D+2 (48 h),menor_es_mejor,3,7.12728,6.97394,7.22029,6.00568,-1.1216,True,False
+MAE Estadístico (regresión lineal),D+2 (48 h),menor_es_mejor,3,7.14013,7.01409,7.275,6.19152,-0.94861,True,False
+MAE LightGBM operativo (principal),D+2 (48 h),menor_es_mejor,3,7.08963,6.95903,7.16822,6.01154,-1.07809,True,False
+MAE LightGBM diagnóstico (no operativo),D+2 (48 h),menor_es_mejor,3,6.33645,6.12301,6.51053,5.25174,-1.08471,True,False
+Mejora puntual del MAE de LightGBM sobre la persistencia (%),D+2 (48 h),mayor_es_mejor,3,23.44238,22.00186,24.16593,25.54804,2.10566,True,False
+Mejora P10 del MAE de LightGBM sobre la persistencia (%),D+2 (48 h),mayor_es_mejor,3,21.54592,19.72608,22.78694,24.05559,2.50967,True,False
+Mejora puntual del MAE de LightGBM sobre la climatología (%),D+2 (48 h),mayor_es_mejor,3,1.83925,0.44088,3.32268,5.62445,3.7852,True,False
+Mejora P10 del MAE de LightGBM sobre la climatología (%),D+2 (48 h),mayor_es_mejor,3,0.68593,-0.59006,2.12248,4.13504,3.44912,True,False
+"Pérdida del diagnóstico al operativo (MAE, µg/m3)",D+2 (48 h),informativo,3,0.75318,0.6311,0.83602,0.7598,0.00662,False,
+Cobertura del ACI al 90 %,D+2 (48 h),cerca_de_nominal,1,0.90343,0.90343,0.90343,0.92548,0.02206,True,True
+Amplitud media del ACI (µg/m3),D+2 (48 h),informativo,1,27.33548,27.33548,27.33548,24.91281,-2.42268,True,
+Brier del modelo para 15 µg/m3,D+2 (48 h),menor_es_mejor,1,0.24522,0.24522,0.24522,0.20841,-0.03681,True,False
+BSS frente a la climatología para 15 µg/m3,D+2 (48 h),mayor_es_mejor,1,0.03687,0.03687,0.03687,0.03765,0.00078,True,False
+BSS frente a la persistencia para 15 µg/m3,D+2 (48 h),mayor_es_mejor,1,0.40891,0.40891,0.40891,0.47602,0.06711,True,False
+F1 del modelo para 15 µg/m3,D+2 (48 h),mayor_es_mejor,1,0.64937,0.64937,0.64937,0.54158,-0.10779,True,True
+F1 de la persistencia para 15 µg/m3,D+2 (48 h),informativo,1,0.56716,0.56716,0.56716,0.4086,-0.15856,True,
+Precisión del modelo para 15 µg/m3,D+2 (48 h),informativo,1,0.56416,0.56416,0.56416,0.53361,-0.03055,True,
+Exhaustividad del modelo para 15 µg/m3,D+2 (48 h),informativo,1,0.76489,0.76489,0.76489,0.54978,-0.21511,True,
+Brier del modelo para 25 µg/m3,D+2 (48 h),menor_es_mejor,1,0.03952,0.03952,0.03952,0.01116,-0.02836,True,False
+BSS frente a la climatología para 25 µg/m3,D+2 (48 h),mayor_es_mejor,1,-0.05817,-0.05817,-0.05817,-0.09983,-0.04166,True,True
+BSS frente a la persistencia para 25 µg/m3,D+2 (48 h),mayor_es_mejor,1,0.27428,0.27428,0.27428,0.35547,0.08119,True,False

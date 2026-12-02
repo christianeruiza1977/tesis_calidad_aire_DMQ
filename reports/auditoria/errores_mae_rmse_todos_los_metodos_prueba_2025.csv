@@ -1,0 +1,37 @@
+HORIZONTE,ANIO_PRUEBA,ESTACION,METODO,HORAS,MAE,RMSE
+D+1 (24 h),2025,BELISARIO,Persistencia,8446,8.32113,10.92776
+D+1 (24 h),2025,CENTRO,Persistencia,8340,7.49033,9.79811
+D+1 (24 h),2025,PROMEDIO,Persistencia,16786,7.90573,10.36293
+D+1 (24 h),2025,BELISARIO,Climatología,8446,6.5887,8.30452
+D+1 (24 h),2025,CENTRO,Climatología,8340,6.18124,7.67404
+D+1 (24 h),2025,PROMEDIO,Climatología,16786,6.38497,7.98928
+D+1 (24 h),2025,BELISARIO,HGB sección 17,8446,6.22621,8.02332
+D+1 (24 h),2025,CENTRO,HGB sección 17,8340,5.5732,7.12293
+D+1 (24 h),2025,PROMEDIO,HGB sección 17,16786,5.89971,7.57312
+D+1 (24 h),2025,BELISARIO,Estadístico (regresión lineal),8446,6.41497,8.12797
+D+1 (24 h),2025,CENTRO,Estadístico (regresión lineal),8340,5.85611,7.35924
+D+1 (24 h),2025,PROMEDIO,Estadístico (regresión lineal),16786,6.13554,7.74361
+D+1 (24 h),2025,BELISARIO,LightGBM operativo (principal),8446,6.2362,8.03291
+D+1 (24 h),2025,CENTRO,LightGBM operativo (principal),8340,5.56548,7.10923
+D+1 (24 h),2025,PROMEDIO,LightGBM operativo (principal),16786,5.90084,7.57107
+D+1 (24 h),2025,BELISARIO,LightGBM diagnóstico (no operativo),8446,5.52583,7.28745
+D+1 (24 h),2025,CENTRO,LightGBM diagnóstico (no operativo),8340,4.87643,6.36281
+D+1 (24 h),2025,PROMEDIO,LightGBM diagnóstico (no operativo),16786,5.20113,6.82513
+D+2 (48 h),2025,BELISARIO,Persistencia,8420,8.55729,11.13775
+D+2 (48 h),2025,CENTRO,Persistencia,8378,7.59147,9.94077
+D+2 (48 h),2025,PROMEDIO,Persistencia,16798,8.07438,10.53926
+D+2 (48 h),2025,BELISARIO,Climatología,8420,6.57644,8.29058
+D+2 (48 h),2025,CENTRO,Climatología,8378,6.16316,7.65898
+D+2 (48 h),2025,PROMEDIO,Climatología,16798,6.3698,7.97478
+D+2 (48 h),2025,BELISARIO,HGB sección 17,8420,6.40036,8.22384
+D+2 (48 h),2025,CENTRO,HGB sección 17,8378,5.611,7.15936
+D+2 (48 h),2025,PROMEDIO,HGB sección 17,16798,6.00568,7.6916
+D+2 (48 h),2025,BELISARIO,Estadístico (regresión lineal),8420,6.47648,8.21056
+D+2 (48 h),2025,CENTRO,Estadístico (regresión lineal),8378,5.90655,7.42183
+D+2 (48 h),2025,PROMEDIO,Estadístico (regresión lineal),16798,6.19152,7.8162
+D+2 (48 h),2025,BELISARIO,LightGBM operativo (principal),8420,6.40166,8.22406
+D+2 (48 h),2025,CENTRO,LightGBM operativo (principal),8378,5.62141,7.15961
+D+2 (48 h),2025,PROMEDIO,LightGBM operativo (principal),16798,6.01154,7.69183
+D+2 (48 h),2025,BELISARIO,LightGBM diagnóstico (no operativo),8420,5.58151,7.37318
+D+2 (48 h),2025,CENTRO,LightGBM diagnóstico (no operativo),8378,4.92197,6.43489
+D+2 (48 h),2025,PROMEDIO,LightGBM diagnóstico (no operativo),16798,5.25174,6.90404

@@ -1,0 +1,2101 @@
+{
+  "fecha_hora_ejecucion": "2026-11-12 19:01:42",
+  "frase": "evaluación única; no se reajustó nada después",
+  "lecturas_de_2025_registradas_en_la_bitacora": 1,
+  "ejecuciones_anteriores_en_la_bitacora": 0,
+  "anio_evaluado": 2025,
+  "entrenamiento_final": {
+    "desde": "2021-01-01 07:00:00",
+    "hasta_maximo": "2024-12-29 23:00:00",
+    "limite_exclusivo": "2024-12-30 00:00:00",
+    "hueco_horas": 48
+  },
+  "notebook": {
+    "ruta": "notebooks/Project_CalidadAire_final_v3.ipynb",
+    "sha256_sin_salidas_al_empezar": "22260a1bb5ab94e7dd5eace613ecb4413d9a00f7412451fd05b655a508613580",
+    "celdas_al_empezar": 174,
+    "sha256_copia_sellada_pre_2025": "bc3a1dded078b4ef87bc40a3de98aebe764bf3d5b4fa0bdd5fbe8b6e62d3f964",
+    "celdas_0_a_139_identicas_a_la_copia_sellada": true
+  },
+  "hashes_sello_verificados": {
+    "umbral_mejora_persistencia.json": {
+      "ruta": "reports/auditoria/umbral_mejora_persistencia.json",
+      "sha256_sellado": "a624f813275b8b1f145ae3a17bfd68622cd3f454b8417d547a96a124da4bd638",
+      "sha256_actual": "a624f813275b8b1f145ae3a17bfd68622cd3f454b8417d547a96a124da4bd638",
+      "coincide": true
+    },
+    "umbral_mejora_climatologia.json": {
+      "ruta": "reports/auditoria/umbral_mejora_climatologia.json",
+      "sha256_sellado": "2fa761d0a843ca2f39f761af95c5b2002c70a2dd279af4dd909a96802a1b3578",
+      "sha256_actual": "2fa761d0a843ca2f39f761af95c5b2002c70a2dd279af4dd909a96802a1b3578",
+      "coincide": true
+    },
+    "configuracion_etapa2_congelada.json": {
+      "ruta": "reports/auditoria/configuracion_etapa2_congelada.json",
+      "sha256_sellado": "491164294d08c1e3185e50d217055d576d781222303b9ba215b74ef17c111cca",
+      "sha256_actual": "491164294d08c1e3185e50d217055d576d781222303b9ba215b74ef17c111cca",
+      "coincide": true
+    },
+    "residuos_calibracion_pliegue_2024_para_evaluacion_posterior.csv": {
+      "ruta": "reports/auditoria/residuos_calibracion_pliegue_2024_para_evaluacion_posterior.csv",
+      "sha256_sellado": "98b37a89cb5a80c953844247ad37e798512275a38fac1032742622b49ea9334b",
+      "sha256_actual": "98b37a89cb5a80c953844247ad37e798512275a38fac1032742622b49ea9334b",
+      "coincide": true
+    },
+    "requirements.lock.txt": {
+      "ruta": "requirements.lock.txt",
+      "sha256_sellado": "0cb55e0f5a290fcb4f2a41ba1a180e8e5047615495099cf648543d59283cda56",
+      "sha256_actual": "0cb55e0f5a290fcb4f2a41ba1a180e8e5047615495099cf648543d59283cda56",
+      "coincide": true
+    },
+    "requirements.txt": {
+      "ruta": "requirements.txt",
+      "sha256_sellado": "c942a61677e28af52c8b1d82ee246d5ced6d84fc4cdbdef77429bc1439059859",
+      "sha256_actual": "c942a61677e28af52c8b1d82ee246d5ced6d84fc4cdbdef77429bc1439059859",
+      "coincide": true
+    },
+    "base_consolidada": {
+      "ruta": "data/processed/consolidated/calidad_aire_centro_belisario_2021_2025_horaria_validada.csv",
+      "sha256_sellado": "0faa74b9b41ae74998a7b4420bf79df564ca48c25949eaf727967b85f9adf1fd",
+      "sha256_actual": "0faa74b9b41ae74998a7b4420bf79df564ca48c25949eaf727967b85f9adf1fd",
+      "coincide": true
+    }
+  },
+  "entorno": {
+    "kernel": "C:\\Users\\ChristianRuiz\\VSProjects\\TestCalidadAire\\.venv\\Scripts\\python.exe",
+    "python": "3.14.3",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "statsmodels": "0.15.0"
+  },
+  "parametros_congelados_leidos": {
+    "x_pct": 15.0,
+    "z_pct": 0.0,
+    "hiperparametros_lightgbm": {
+      "objective": "l1",
+      "subsample": 0.8,
+      "subsample_freq": 1,
+      "colsample_bytree": 0.8,
+      "reg_lambda": 1.0,
+      "random_state": 42,
+      "deterministic": true,
+      "force_row_wise": true,
+      "n_jobs": 4,
+      "verbose": -1,
+      "num_leaves": 31,
+      "learning_rate": 0.03,
+      "n_estimators": 600,
+      "min_child_samples": 200
+    },
+    "hiperparametros_hgb": {
+      "loss": "absolute_error",
+      "learning_rate": 0.05,
+      "max_iter": 300,
+      "max_depth": 6,
+      "min_samples_leaf": 50,
+      "l2_regularization": 1.0,
+      "early_stopping": false,
+      "random_state": 42
+    },
+    "nivel_intervalo": 0.9,
+    "gamma_aci": 0.005,
+    "retraso_aci_dias": {
+      "D+1 (24 h)": 2,
+      "D+2 (48 h)": 3
+    },
+    "corte_alerta": 0.5,
+    "umbrales_ug_m3": [
+      15,
+      25
+    ],
+    "horas_minimas_dia_valido": 18,
+    "bootstrap": {
+      "remuestras": 1000,
+      "remuestras_bss": 1000,
+      "bloque_dias": 7,
+      "percentil": 10,
+      "semillas": {
+        "base": 42,
+        "z": 43,
+        "bss": 44,
+        "fuga": 45,
+        "permutacion": 46,
+        "comparaciones": 47
+      }
+    },
+    "calibracion_para_2025": "pliegue 2024 (archivo residuos_calibracion_pliegue_2024_para_evaluacion_posterior.csv)"
+  },
+  "veredictos": {
+    "hipotesis_por_horizonte": {
+      "D+1 (24 h)": {
+        "mae_modelo": 5.9008409031798825,
+        "mae_persistencia": 7.905727241933661,
+        "mae_climatologia": 6.384971909671236,
+        "a_vs_persistencia": {
+          "x_pct": 15.0,
+          "mejora_pct": 25.359922969760895,
+          "veredicto": "se cumple"
+        },
+        "b_vs_climatologia": {
+          "z_pct": 0.0,
+          "mejora_pct": 7.582351392306775,
+          "veredicto": "se cumple"
+        },
+        "c_descriptivo_p10": {
+          "vs_persistencia_pct": 24.005533235943304,
+          "vs_climatologia_pct": 6.090704078274519
+        },
+        "veredicto_hipotesis": "se cumple"
+      },
+      "D+2 (48 h)": {
+        "mae_modelo": 6.0115351669363495,
+        "mae_persistencia": 8.07438134274871,
+        "mae_climatologia": 6.369801183851113,
+        "a_vs_persistencia": {
+          "x_pct": 15.0,
+          "mejora_pct": 25.54804000760904,
+          "veredicto": "se cumple"
+        },
+        "b_vs_climatologia": {
+          "z_pct": 0.0,
+          "mejora_pct": 5.624445827650771,
+          "veredicto": "se cumple"
+        },
+        "c_descriptivo_p10": {
+          "vs_persistencia_pct": 24.05558654116288,
+          "vs_climatologia_pct": 4.135043682528303
+        },
+        "veredicto_hipotesis": "se cumple"
+      }
+    },
+    "hipotesis_global": "se cumple",
+    "bss_15_frente_a_climatologia": {
+      "D+1 (24 h)": "BSS > 0 y el intervalo no incluye 0: mejora sobre la climatología",
+      "D+2 (48 h)": "BSS > 0 pero el intervalo incluye 0: no se afirma mejora"
+    },
+    "f1_modelo_mayor_que_persistencia_15": {
+      "D+1 (24 h)": true,
+      "D+2 (48 h)": true
+    },
+    "cobertura_aci_dentro_de_85_95_promedio": {
+      "D+1 (24 h)": true,
+      "D+2 (48 h)": true
+    },
+    "criterio_25_ug_m3": "descriptivo: sin criterio de aprobación y sin F1"
+  },
+  "tablas": {
+    "errores_mae_rmse": [
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "Persistencia",
+        "HORAS": 8446,
+        "MAE": 8.32113,
+        "RMSE": 10.92776
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "Persistencia",
+        "HORAS": 8340,
+        "MAE": 7.49033,
+        "RMSE": 9.79811
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "Persistencia",
+        "HORAS": 16786,
+        "MAE": 7.90573,
+        "RMSE": 10.36293
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "Climatología",
+        "HORAS": 8446,
+        "MAE": 6.5887,
+        "RMSE": 8.30452
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "Climatología",
+        "HORAS": 8340,
+        "MAE": 6.18124,
+        "RMSE": 7.67404
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "Climatología",
+        "HORAS": 16786,
+        "MAE": 6.38497,
+        "RMSE": 7.98928
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "HGB sección 17",
+        "HORAS": 8446,
+        "MAE": 6.22621,
+        "RMSE": 8.02332
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "HGB sección 17",
+        "HORAS": 8340,
+        "MAE": 5.5732,
+        "RMSE": 7.12293
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "HGB sección 17",
+        "HORAS": 16786,
+        "MAE": 5.89971,
+        "RMSE": 7.57312
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "Estadístico (regresión lineal)",
+        "HORAS": 8446,
+        "MAE": 6.41497,
+        "RMSE": 8.12797
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "Estadístico (regresión lineal)",
+        "HORAS": 8340,
+        "MAE": 5.85611,
+        "RMSE": 7.35924
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "Estadístico (regresión lineal)",
+        "HORAS": 16786,
+        "MAE": 6.13554,
+        "RMSE": 7.74361
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "LightGBM operativo (principal)",
+        "HORAS": 8446,
+        "MAE": 6.2362,
+        "RMSE": 8.03291
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "LightGBM operativo (principal)",
+        "HORAS": 8340,
+        "MAE": 5.56548,
+        "RMSE": 7.10923
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "LightGBM operativo (principal)",
+        "HORAS": 16786,
+        "MAE": 5.90084,
+        "RMSE": 7.57107
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "LightGBM diagnóstico (no operativo)",
+        "HORAS": 8446,
+        "MAE": 5.52583,
+        "RMSE": 7.28745
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "LightGBM diagnóstico (no operativo)",
+        "HORAS": 8340,
+        "MAE": 4.87643,
+        "RMSE": 6.36281
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "LightGBM diagnóstico (no operativo)",
+        "HORAS": 16786,
+        "MAE": 5.20113,
+        "RMSE": 6.82513
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "Persistencia",
+        "HORAS": 8420,
+        "MAE": 8.55729,
+        "RMSE": 11.13775
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "Persistencia",
+        "HORAS": 8378,
+        "MAE": 7.59147,
+        "RMSE": 9.94077
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "Persistencia",
+        "HORAS": 16798,
+        "MAE": 8.07438,
+        "RMSE": 10.53926
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "Climatología",
+        "HORAS": 8420,
+        "MAE": 6.57644,
+        "RMSE": 8.29058
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "Climatología",
+        "HORAS": 8378,
+        "MAE": 6.16316,
+        "RMSE": 7.65898
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "Climatología",
+        "HORAS": 16798,
+        "MAE": 6.3698,
+        "RMSE": 7.97478
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "HGB sección 17",
+        "HORAS": 8420,
+        "MAE": 6.40036,
+        "RMSE": 8.22384
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "HGB sección 17",
+        "HORAS": 8378,
+        "MAE": 5.611,
+        "RMSE": 7.15936
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "HGB sección 17",
+        "HORAS": 16798,
+        "MAE": 6.00568,
+        "RMSE": 7.6916
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "Estadístico (regresión lineal)",
+        "HORAS": 8420,
+        "MAE": 6.47648,
+        "RMSE": 8.21056
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "Estadístico (regresión lineal)",
+        "HORAS": 8378,
+        "MAE": 5.90655,
+        "RMSE": 7.42183
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "Estadístico (regresión lineal)",
+        "HORAS": 16798,
+        "MAE": 6.19152,
+        "RMSE": 7.8162
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "LightGBM operativo (principal)",
+        "HORAS": 8420,
+        "MAE": 6.40166,
+        "RMSE": 8.22406
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "LightGBM operativo (principal)",
+        "HORAS": 8378,
+        "MAE": 5.62141,
+        "RMSE": 7.15961
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "LightGBM operativo (principal)",
+        "HORAS": 16798,
+        "MAE": 6.01154,
+        "RMSE": 7.69183
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "METODO": "LightGBM diagnóstico (no operativo)",
+        "HORAS": 8420,
+        "MAE": 5.58151,
+        "RMSE": 7.37318
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "METODO": "LightGBM diagnóstico (no operativo)",
+        "HORAS": 8378,
+        "MAE": 4.92197,
+        "RMSE": 6.43489
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "METODO": "LightGBM diagnóstico (no operativo)",
+        "HORAS": 16798,
+        "MAE": 5.25174,
+        "RMSE": 6.90404
+      }
+    ],
+    "contraste_hipotesis": [
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "MAE_MODELO": 5.90084,
+        "MAE_PERSISTENCIA": 7.90573,
+        "MAE_CLIMATOLOGIA": 6.38497,
+        "X_PCT": 15.0,
+        "MEJORA_VS_PERSISTENCIA_PCT": 25.35992,
+        "CUMPLE_A_VS_PERSISTENCIA": true,
+        "Z_PCT": 0.0,
+        "MEJORA_VS_CLIMATOLOGIA_PCT": 7.58235,
+        "CUMPLE_B_VS_CLIMATOLOGIA": true,
+        "P10_VS_PERSISTENCIA_PCT": 24.00553,
+        "P10_VS_CLIMATOLOGIA_PCT": 6.0907,
+        "VEREDICTO_HIPOTESIS": "se cumple"
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "MAE_MODELO": 6.01154,
+        "MAE_PERSISTENCIA": 8.07438,
+        "MAE_CLIMATOLOGIA": 6.3698,
+        "X_PCT": 15.0,
+        "MEJORA_VS_PERSISTENCIA_PCT": 25.54804,
+        "CUMPLE_A_VS_PERSISTENCIA": true,
+        "Z_PCT": 0.0,
+        "MEJORA_VS_CLIMATOLOGIA_PCT": 5.62445,
+        "CUMPLE_B_VS_CLIMATOLOGIA": true,
+        "P10_VS_PERSISTENCIA_PCT": 24.05559,
+        "P10_VS_CLIMATOLOGIA_PCT": 4.13504,
+        "VEREDICTO_HIPOTESIS": "se cumple"
+      }
+    ],
+    "mejora_p10": [
+      {
+        "MODELO": "LightGBM operativo (principal)",
+        "REFERENCIA": "Persistencia",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16786,
+        "MAE_MODELO": 5.90084,
+        "MAE_REFERENCIA": 7.90573,
+        "MEJORA_PCT": 25.35992,
+        "MEJORA_P10_PCT": 24.00553
+      },
+      {
+        "MODELO": "LightGBM operativo (principal)",
+        "REFERENCIA": "Persistencia",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16798,
+        "MAE_MODELO": 6.01154,
+        "MAE_REFERENCIA": 8.07438,
+        "MEJORA_PCT": 25.54804,
+        "MEJORA_P10_PCT": 24.05559
+      },
+      {
+        "MODELO": "LightGBM operativo (principal)",
+        "REFERENCIA": "Climatología",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16786,
+        "MAE_MODELO": 5.90084,
+        "MAE_REFERENCIA": 6.38497,
+        "MEJORA_PCT": 7.58235,
+        "MEJORA_P10_PCT": 6.0907
+      },
+      {
+        "MODELO": "LightGBM operativo (principal)",
+        "REFERENCIA": "Climatología",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16798,
+        "MAE_MODELO": 6.01154,
+        "MAE_REFERENCIA": 6.3698,
+        "MEJORA_PCT": 5.62445,
+        "MEJORA_P10_PCT": 4.13504
+      },
+      {
+        "MODELO": "HGB sección 17 (contraste)",
+        "REFERENCIA": "Persistencia",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16786,
+        "MAE_MODELO": 5.89971,
+        "MAE_REFERENCIA": 7.90573,
+        "MEJORA_PCT": 25.37427,
+        "MEJORA_P10_PCT": 23.98359
+      },
+      {
+        "MODELO": "HGB sección 17 (contraste)",
+        "REFERENCIA": "Persistencia",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16798,
+        "MAE_MODELO": 6.00568,
+        "MAE_REFERENCIA": 8.07438,
+        "MEJORA_PCT": 25.62057,
+        "MEJORA_P10_PCT": 24.05811
+      },
+      {
+        "MODELO": "HGB sección 17 (contraste)",
+        "REFERENCIA": "Climatología",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16786,
+        "MAE_MODELO": 5.89971,
+        "MAE_REFERENCIA": 6.38497,
+        "MEJORA_PCT": 7.60012,
+        "MEJORA_P10_PCT": 6.10711
+      },
+      {
+        "MODELO": "HGB sección 17 (contraste)",
+        "REFERENCIA": "Climatología",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16798,
+        "MAE_MODELO": 6.00568,
+        "MAE_REFERENCIA": 6.3698,
+        "MEJORA_PCT": 5.71638,
+        "MEJORA_P10_PCT": 4.24263
+      },
+      {
+        "MODELO": "Estadístico (regresión lineal)",
+        "REFERENCIA": "Persistencia",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16786,
+        "MAE_MODELO": 6.13554,
+        "MAE_REFERENCIA": 7.90573,
+        "MEJORA_PCT": 22.39121,
+        "MEJORA_P10_PCT": 20.84208
+      },
+      {
+        "MODELO": "Estadístico (regresión lineal)",
+        "REFERENCIA": "Persistencia",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16798,
+        "MAE_MODELO": 6.19152,
+        "MAE_REFERENCIA": 8.07438,
+        "MEJORA_PCT": 23.31901,
+        "MEJORA_P10_PCT": 21.72573
+      },
+      {
+        "MODELO": "Estadístico (regresión lineal)",
+        "REFERENCIA": "Climatología",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16786,
+        "MAE_MODELO": 6.13554,
+        "MAE_REFERENCIA": 6.38497,
+        "MEJORA_PCT": 3.90655,
+        "MEJORA_P10_PCT": 2.64745
+      },
+      {
+        "MODELO": "Estadístico (regresión lineal)",
+        "REFERENCIA": "Climatología",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "HORAS_EVALUADAS": 16798,
+        "MAE_MODELO": 6.19152,
+        "MAE_REFERENCIA": 6.3698,
+        "MEJORA_PCT": 2.79892,
+        "MEJORA_P10_PCT": 1.52542
+      }
+    ],
+    "perdida_diagnostico_operativo": [
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "MAE_OPERATIVO": 6.2362,
+        "MAE_DIAGNOSTICO": 5.52583,
+        "PERDIDA_MAE": 0.71037,
+        "PERDIDA_PCT_SOBRE_DIAGNOSTICO": 12.85536
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "MAE_OPERATIVO": 5.56548,
+        "MAE_DIAGNOSTICO": 4.87643,
+        "PERDIDA_MAE": 0.68905,
+        "PERDIDA_PCT_SOBRE_DIAGNOSTICO": 14.13021
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "MAE_OPERATIVO": 5.90084,
+        "MAE_DIAGNOSTICO": 5.20113,
+        "PERDIDA_MAE": 0.69971,
+        "PERDIDA_PCT_SOBRE_DIAGNOSTICO": 13.45299
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "MAE_OPERATIVO": 6.40166,
+        "MAE_DIAGNOSTICO": 5.58151,
+        "PERDIDA_MAE": 0.82015,
+        "PERDIDA_PCT_SOBRE_DIAGNOSTICO": 14.69412
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "MAE_OPERATIVO": 5.62141,
+        "MAE_DIAGNOSTICO": 4.92197,
+        "PERDIDA_MAE": 0.69944,
+        "PERDIDA_PCT_SOBRE_DIAGNOSTICO": 14.21053
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "MAE_OPERATIVO": 6.01154,
+        "MAE_DIAGNOSTICO": 5.25174,
+        "PERDIDA_MAE": 0.7598,
+        "PERDIDA_PCT_SOBRE_DIAGNOSTICO": 14.46751
+      }
+    ],
+    "cobertura_amplitud_intervalos": [
+      {
+        "METODO": "ACI (principal)",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "HORAS": 8446,
+        "COBERTURA": 0.91949,
+        "AMPLITUD_MEDIA": 25.53233,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "ACI (principal)",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "HORAS": 8340,
+        "COBERTURA": 0.9295,
+        "AMPLITUD_MEDIA": 23.53881,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "ACI (principal)",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "HORAS": 16786,
+        "COBERTURA": 0.92449,
+        "AMPLITUD_MEDIA": 24.53557,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "ACI (principal)",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "HORAS": 8420,
+        "COBERTURA": 0.91865,
+        "AMPLITUD_MEDIA": 25.78352,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "ACI (principal)",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "HORAS": 8378,
+        "COBERTURA": 0.93232,
+        "AMPLITUD_MEDIA": 24.04209,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "ACI (principal)",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "HORAS": 16798,
+        "COBERTURA": 0.92548,
+        "AMPLITUD_MEDIA": 24.91281,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "Conforme dividido (estático)",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "HORAS": 8446,
+        "COBERTURA": 0.94459,
+        "AMPLITUD_MEDIA": 27.69153,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "Conforme dividido (estático)",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "HORAS": 8340,
+        "COBERTURA": 0.95216,
+        "AMPLITUD_MEDIA": 25.40467,
+        "DENTRO_DE_85_95": false
+      },
+      {
+        "METODO": "Conforme dividido (estático)",
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "HORAS": 16786,
+        "COBERTURA": 0.94837,
+        "AMPLITUD_MEDIA": 26.5481,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "Conforme dividido (estático)",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "HORAS": 8420,
+        "COBERTURA": 0.9405,
+        "AMPLITUD_MEDIA": 27.66601,
+        "DENTRO_DE_85_95": true
+      },
+      {
+        "METODO": "Conforme dividido (estático)",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "HORAS": 8378,
+        "COBERTURA": 0.95488,
+        "AMPLITUD_MEDIA": 25.94198,
+        "DENTRO_DE_85_95": false
+      },
+      {
+        "METODO": "Conforme dividido (estático)",
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "PROMEDIO",
+        "HORAS": 16798,
+        "COBERTURA": 0.94769,
+        "AMPLITUD_MEDIA": 26.804,
+        "DENTRO_DE_85_95": true
+      }
+    ],
+    "excedencia_por_estacion_horizonte": [
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "UMBRAL": 15,
+        "DIAS_VALIDOS": 349,
+        "EVENTOS": 140,
+        "BRIER_MODELO": 0.21649,
+        "BRIER_CLIMATOLOGIA": 0.22012,
+        "BRIER_PERSISTENCIA": 0.40401,
+        "BSS_VS_CLIMATOLOGIA": 0.0165,
+        "BSS_VS_PERSISTENCIA": 0.46415,
+        "ACIERTOS_MODELO": 103,
+        "FALSAS_ALARMAS_MODELO": 87,
+        "OMISIONES_MODELO": 37,
+        "PRECISION_MODELO": 0.54211,
+        "EXHAUSTIVIDAD_MODELO": 0.73571,
+        "F1_MODELO": 0.62424,
+        "ACIERTOS_PERSISTENCIA": 69,
+        "FALSAS_ALARMAS_PERSISTENCIA": 70,
+        "OMISIONES_PERSISTENCIA": 71,
+        "PRECISION_PERSISTENCIA": 0.4964,
+        "EXHAUSTIVIDAD_PERSISTENCIA": 0.49286,
+        "F1_PERSISTENCIA": 0.49462,
+        "ACIERTOS_CLIMATOLOGIA": 101,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 96,
+        "OMISIONES_CLIMATOLOGIA": 39,
+        "PRECISION_CLIMATOLOGIA": 0.51269,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": 0.72143,
+        "F1_CLIMATOLOGIA": 0.59941
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "UMBRAL": 25,
+        "DIAS_VALIDOS": 349,
+        "EVENTOS": 5,
+        "BRIER_MODELO": 0.01548,
+        "BRIER_CLIMATOLOGIA": 0.01553,
+        "BRIER_PERSISTENCIA": 0.02865,
+        "BSS_VS_CLIMATOLOGIA": 0.00308,
+        "BSS_VS_PERSISTENCIA": 0.45974,
+        "ACIERTOS_MODELO": 0,
+        "FALSAS_ALARMAS_MODELO": 1,
+        "OMISIONES_MODELO": 5,
+        "PRECISION_MODELO": null,
+        "EXHAUSTIVIDAD_MODELO": null,
+        "F1_MODELO": null,
+        "ACIERTOS_PERSISTENCIA": 0,
+        "FALSAS_ALARMAS_PERSISTENCIA": 5,
+        "OMISIONES_PERSISTENCIA": 5,
+        "PRECISION_PERSISTENCIA": null,
+        "EXHAUSTIVIDAD_PERSISTENCIA": null,
+        "F1_PERSISTENCIA": null,
+        "ACIERTOS_CLIMATOLOGIA": 0,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 0,
+        "OMISIONES_CLIMATOLOGIA": 5,
+        "PRECISION_CLIMATOLOGIA": null,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": null,
+        "F1_CLIMATOLOGIA": null
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "UMBRAL": 15,
+        "DIAS_VALIDOS": 343,
+        "EVENTOS": 92,
+        "BRIER_MODELO": 0.18034,
+        "BRIER_CLIMATOLOGIA": 0.21428,
+        "BRIER_PERSISTENCIA": 0.31778,
+        "BSS_VS_CLIMATOLOGIA": 0.1584,
+        "BSS_VS_PERSISTENCIA": 0.43252,
+        "ACIERTOS_MODELO": 47,
+        "FALSAS_ALARMAS_MODELO": 47,
+        "OMISIONES_MODELO": 45,
+        "PRECISION_MODELO": 0.5,
+        "EXHAUSTIVIDAD_MODELO": 0.51087,
+        "F1_MODELO": 0.50538,
+        "ACIERTOS_PERSISTENCIA": 39,
+        "FALSAS_ALARMAS_PERSISTENCIA": 56,
+        "OMISIONES_PERSISTENCIA": 53,
+        "PRECISION_PERSISTENCIA": 0.41053,
+        "EXHAUSTIVIDAD_PERSISTENCIA": 0.42391,
+        "F1_PERSISTENCIA": 0.41711,
+        "ACIERTOS_CLIMATOLOGIA": 65,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 104,
+        "OMISIONES_CLIMATOLOGIA": 27,
+        "PRECISION_CLIMATOLOGIA": 0.38462,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": 0.70652,
+        "F1_CLIMATOLOGIA": 0.49808
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "UMBRAL": 25,
+        "DIAS_VALIDOS": 343,
+        "EVENTOS": 1,
+        "BRIER_MODELO": 0.00525,
+        "BRIER_CLIMATOLOGIA": 0.00472,
+        "BRIER_PERSISTENCIA": 0.00583,
+        "BSS_VS_CLIMATOLOGIA": -0.11394,
+        "BSS_VS_PERSISTENCIA": 0.09894,
+        "ACIERTOS_MODELO": 0,
+        "FALSAS_ALARMAS_MODELO": 0,
+        "OMISIONES_MODELO": 1,
+        "PRECISION_MODELO": null,
+        "EXHAUSTIVIDAD_MODELO": null,
+        "F1_MODELO": null,
+        "ACIERTOS_PERSISTENCIA": 0,
+        "FALSAS_ALARMAS_PERSISTENCIA": 1,
+        "OMISIONES_PERSISTENCIA": 1,
+        "PRECISION_PERSISTENCIA": null,
+        "EXHAUSTIVIDAD_PERSISTENCIA": null,
+        "F1_PERSISTENCIA": null,
+        "ACIERTOS_CLIMATOLOGIA": 0,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 0,
+        "OMISIONES_CLIMATOLOGIA": 1,
+        "PRECISION_CLIMATOLOGIA": null,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": null,
+        "F1_CLIMATOLOGIA": null
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "UMBRAL": 15,
+        "DIAS_VALIDOS": 347,
+        "EVENTOS": 140,
+        "BRIER_MODELO": 0.22584,
+        "BRIER_CLIMATOLOGIA": 0.2197,
+        "BRIER_PERSISTENCIA": 0.44957,
+        "BSS_VS_CLIMATOLOGIA": -0.02792,
+        "BSS_VS_PERSISTENCIA": 0.49766,
+        "ACIERTOS_MODELO": 90,
+        "FALSAS_ALARMAS_MODELO": 70,
+        "OMISIONES_MODELO": 50,
+        "PRECISION_MODELO": 0.5625,
+        "EXHAUSTIVIDAD_MODELO": 0.64286,
+        "F1_MODELO": 0.6,
+        "ACIERTOS_PERSISTENCIA": 62,
+        "FALSAS_ALARMAS_PERSISTENCIA": 78,
+        "OMISIONES_PERSISTENCIA": 78,
+        "PRECISION_PERSISTENCIA": 0.44286,
+        "EXHAUSTIVIDAD_PERSISTENCIA": 0.44286,
+        "F1_PERSISTENCIA": 0.44286,
+        "ACIERTOS_CLIMATOLOGIA": 101,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 94,
+        "OMISIONES_CLIMATOLOGIA": 39,
+        "PRECISION_CLIMATOLOGIA": 0.51795,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": 0.72143,
+        "F1_CLIMATOLOGIA": 0.60299
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "BELISARIO",
+        "UMBRAL": 25,
+        "DIAS_VALIDOS": 347,
+        "EVENTOS": 5,
+        "BRIER_MODELO": 0.01646,
+        "BRIER_CLIMATOLOGIA": 0.0156,
+        "BRIER_PERSISTENCIA": 0.02882,
+        "BSS_VS_CLIMATOLOGIA": -0.05481,
+        "BSS_VS_PERSISTENCIA": 0.4289,
+        "ACIERTOS_MODELO": 1,
+        "FALSAS_ALARMAS_MODELO": 0,
+        "OMISIONES_MODELO": 4,
+        "PRECISION_MODELO": null,
+        "EXHAUSTIVIDAD_MODELO": null,
+        "F1_MODELO": null,
+        "ACIERTOS_PERSISTENCIA": 0,
+        "FALSAS_ALARMAS_PERSISTENCIA": 5,
+        "OMISIONES_PERSISTENCIA": 5,
+        "PRECISION_PERSISTENCIA": null,
+        "EXHAUSTIVIDAD_PERSISTENCIA": null,
+        "F1_PERSISTENCIA": null,
+        "ACIERTOS_CLIMATOLOGIA": 0,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 0,
+        "OMISIONES_CLIMATOLOGIA": 5,
+        "PRECISION_CLIMATOLOGIA": null,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": null,
+        "F1_CLIMATOLOGIA": null
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "UMBRAL": 15,
+        "DIAS_VALIDOS": 344,
+        "EVENTOS": 91,
+        "BRIER_MODELO": 0.19099,
+        "BRIER_CLIMATOLOGIA": 0.21343,
+        "BRIER_PERSISTENCIA": 0.34593,
+        "BSS_VS_CLIMATOLOGIA": 0.10514,
+        "BSS_VS_PERSISTENCIA": 0.44789,
+        "ACIERTOS_MODELO": 37,
+        "FALSAS_ALARMAS_MODELO": 41,
+        "OMISIONES_MODELO": 54,
+        "PRECISION_MODELO": 0.47436,
+        "EXHAUSTIVIDAD_MODELO": 0.40659,
+        "F1_MODELO": 0.43787,
+        "ACIERTOS_PERSISTENCIA": 33,
+        "FALSAS_ALARMAS_PERSISTENCIA": 61,
+        "OMISIONES_PERSISTENCIA": 58,
+        "PRECISION_PERSISTENCIA": 0.35106,
+        "EXHAUSTIVIDAD_PERSISTENCIA": 0.36264,
+        "F1_PERSISTENCIA": 0.35676,
+        "ACIERTOS_CLIMATOLOGIA": 64,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 104,
+        "OMISIONES_CLIMATOLOGIA": 27,
+        "PRECISION_CLIMATOLOGIA": 0.38095,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": 0.7033,
+        "F1_CLIMATOLOGIA": 0.49421
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "ESTACION": "CENTRO",
+        "UMBRAL": 25,
+        "DIAS_VALIDOS": 344,
+        "EVENTOS": 1,
+        "BRIER_MODELO": 0.00586,
+        "BRIER_CLIMATOLOGIA": 0.00469,
+        "BRIER_PERSISTENCIA": 0.00581,
+        "BSS_VS_CLIMATOLOGIA": -0.24953,
+        "BSS_VS_PERSISTENCIA": -0.0085,
+        "ACIERTOS_MODELO": 0,
+        "FALSAS_ALARMAS_MODELO": 0,
+        "OMISIONES_MODELO": 1,
+        "PRECISION_MODELO": null,
+        "EXHAUSTIVIDAD_MODELO": null,
+        "F1_MODELO": null,
+        "ACIERTOS_PERSISTENCIA": 0,
+        "FALSAS_ALARMAS_PERSISTENCIA": 1,
+        "OMISIONES_PERSISTENCIA": 1,
+        "PRECISION_PERSISTENCIA": null,
+        "EXHAUSTIVIDAD_PERSISTENCIA": null,
+        "F1_PERSISTENCIA": null,
+        "ACIERTOS_CLIMATOLOGIA": 0,
+        "FALSAS_ALARMAS_CLIMATOLOGIA": 0,
+        "OMISIONES_CLIMATOLOGIA": 1,
+        "PRECISION_CLIMATOLOGIA": null,
+        "EXHAUSTIVIDAD_CLIMATOLOGIA": null,
+        "F1_CLIMATOLOGIA": null
+      }
+    ],
+    "excedencia_agrupada": [
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "UMBRAL": 15,
+        "DIAS_VALIDOS": 692,
+        "EVENTOS": 232,
+        "ALERTAS_MODELO": 284,
+        "BRIER_MODELO": 0.19841,
+        "BRIER_CLIMATOLOGIA": 0.2172,
+        "BRIER_PERSISTENCIA": 0.3609,
+        "BSS_VS_CLIMATOLOGIA": 0.08649,
+        "BSS_CLIM_IC_BAJO": 0.02254,
+        "BSS_CLIM_IC_ALTO": 0.16121,
+        "BSS_VS_PERSISTENCIA": 0.45023,
+        "BSS_PERS_IC_BAJO": 0.39686,
+        "BSS_PERS_IC_ALTO": 0.5111,
+        "P_MEDIA_DIAS_EVENTO": 0.59126,
+        "P_MEDIA_DIAS_SIN_EVENTO": 0.39627,
+        "BSS_CLIM_IC_INCLUYE_0": false,
+        "BSS_PERS_IC_INCLUYE_0": false,
+        "PRECISION_MODELO": 0.52817,
+        "EXHAUSTIVIDAD_MODELO": 0.64655,
+        "F1_MODELO": 0.5814,
+        "F1_MODELO_IC_BAJO": 0.50316,
+        "F1_MODELO_IC_ALTO": 0.65704,
+        "PRECISION_PERS": 0.46154,
+        "EXHAUSTIVIDAD_PERS": 0.46552,
+        "F1_PERS": 0.46352,
+        "F1_PERS_IC_BAJO": 0.37463,
+        "F1_PERS_IC_ALTO": 0.54778,
+        "F1_PROPORCION_REMUESTRAS_MODELO_MAYOR_QUE_PERSISTENCIA": 1.0
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ANIO_PRUEBA": 2025,
+        "UMBRAL": 25,
+        "DIAS_VALIDOS": 692,
+        "EVENTOS": 6,
+        "ALERTAS_MODELO": 1,
+        "BRIER_MODELO": 0.01037,
+        "BRIER_CLIMATOLOGIA": 0.01012,
+        "BRIER_PERSISTENCIA": 0.01724,
+        "BSS_VS_CLIMATOLOGIA": -0.02419,
+        "BSS_CLIM_IC_BAJO": -0.26237,
+        "BSS_CLIM_IC_ALTO": 0.13299,
+        "BSS_VS_PERSISTENCIA": 0.39873,
+        "BSS_PERS_IC_BAJO": -0.01142,
+        "BSS_PERS_IC_ALTO": 0.52462,
+        "P_MEDIA_DIAS_EVENTO": 0.21186,
+        "P_MEDIA_DIAS_SIN_EVENTO": 0.04206,
+        "BSS_CLIM_IC_INCLUYE_0": true,
+        "BSS_PERS_IC_INCLUYE_0": true,
+        "PRECISION_MODELO": null,
+        "EXHAUSTIVIDAD_MODELO": null,
+        "F1_MODELO": null,
+        "F1_MODELO_IC_BAJO": null,
+        "F1_MODELO_IC_ALTO": null,
+        "PRECISION_PERS": null,
+        "EXHAUSTIVIDAD_PERS": null,
+        "F1_PERS": null,
+        "F1_PERS_IC_BAJO": null,
+        "F1_PERS_IC_ALTO": null,
+        "F1_PROPORCION_REMUESTRAS_MODELO_MAYOR_QUE_PERSISTENCIA": null
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "UMBRAL": 15,
+        "DIAS_VALIDOS": 691,
+        "EVENTOS": 231,
+        "ALERTAS_MODELO": 238,
+        "BRIER_MODELO": 0.20841,
+        "BRIER_CLIMATOLOGIA": 0.21657,
+        "BRIER_PERSISTENCIA": 0.39775,
+        "BSS_VS_CLIMATOLOGIA": 0.03765,
+        "BSS_CLIM_IC_BAJO": -0.02186,
+        "BSS_CLIM_IC_ALTO": 0.10404,
+        "BSS_VS_PERSISTENCIA": 0.47602,
+        "BSS_PERS_IC_BAJO": 0.41755,
+        "BSS_PERS_IC_ALTO": 0.53261,
+        "P_MEDIA_DIAS_EVENTO": 0.55067,
+        "P_MEDIA_DIAS_SIN_EVENTO": 0.40293,
+        "BSS_CLIM_IC_INCLUYE_0": true,
+        "BSS_PERS_IC_INCLUYE_0": false,
+        "PRECISION_MODELO": 0.53361,
+        "EXHAUSTIVIDAD_MODELO": 0.54978,
+        "F1_MODELO": 0.54158,
+        "F1_MODELO_IC_BAJO": 0.45939,
+        "F1_MODELO_IC_ALTO": 0.62272,
+        "PRECISION_PERS": 0.40598,
+        "EXHAUSTIVIDAD_PERS": 0.41126,
+        "F1_PERS": 0.4086,
+        "F1_PERS_IC_BAJO": 0.31997,
+        "F1_PERS_IC_ALTO": 0.50259,
+        "F1_PROPORCION_REMUESTRAS_MODELO_MAYOR_QUE_PERSISTENCIA": 0.999
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ANIO_PRUEBA": 2025,
+        "UMBRAL": 25,
+        "DIAS_VALIDOS": 691,
+        "EVENTOS": 6,
+        "ALERTAS_MODELO": 1,
+        "BRIER_MODELO": 0.01116,
+        "BRIER_CLIMATOLOGIA": 0.01015,
+        "BRIER_PERSISTENCIA": 0.01732,
+        "BSS_VS_CLIMATOLOGIA": -0.09983,
+        "BSS_CLIM_IC_BAJO": -0.30931,
+        "BSS_CLIM_IC_ALTO": 0.03138,
+        "BSS_VS_PERSISTENCIA": 0.35547,
+        "BSS_PERS_IC_BAJO": 0.00259,
+        "BSS_PERS_IC_ALTO": 0.48967,
+        "P_MEDIA_DIAS_EVENTO": 0.16635,
+        "P_MEDIA_DIAS_SIN_EVENTO": 0.04507,
+        "BSS_CLIM_IC_INCLUYE_0": true,
+        "BSS_PERS_IC_INCLUYE_0": false,
+        "PRECISION_MODELO": null,
+        "EXHAUSTIVIDAD_MODELO": null,
+        "F1_MODELO": null,
+        "F1_MODELO_IC_BAJO": null,
+        "F1_MODELO_IC_ALTO": null,
+        "PRECISION_PERS": null,
+        "EXHAUSTIVIDAD_PERS": null,
+        "F1_PERS": null,
+        "F1_PERS_IC_BAJO": null,
+        "F1_PERS_IC_ALTO": null,
+        "F1_PROPORCION_REMUESTRAS_MODELO_MAYOR_QUE_PERSISTENCIA": null
+      }
+    ],
+    "eventos_por_estacion_horizonte": [
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ESTACION": "BELISARIO",
+        "DIAS_VALIDOS": 349,
+        "EVENTOS_15": 140,
+        "PCT_EVENTOS_15": 40.1146,
+        "EVENTOS_25": 5,
+        "PCT_EVENTOS_25": 1.4327
+      },
+      {
+        "HORIZONTE": "D+1 (24 h)",
+        "ESTACION": "CENTRO",
+        "DIAS_VALIDOS": 343,
+        "EVENTOS_15": 92,
+        "PCT_EVENTOS_15": 26.8222,
+        "EVENTOS_25": 1,
+        "PCT_EVENTOS_25": 0.2915
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ESTACION": "BELISARIO",
+        "DIAS_VALIDOS": 347,
+        "EVENTOS_15": 140,
+        "PCT_EVENTOS_15": 40.3458,
+        "EVENTOS_25": 5,
+        "PCT_EVENTOS_25": 1.4409
+      },
+      {
+        "HORIZONTE": "D+2 (48 h)",
+        "ESTACION": "CENTRO",
+        "DIAS_VALIDOS": 344,
+        "EVENTOS_15": 91,
+        "PCT_EVENTOS_15": 26.4535,
+        "EVENTOS_25": 1,
+        "PCT_EVENTOS_25": 0.2907
+      }
+    ],
+    "regimen_dias_sobre_15_y_25": [
+      {
+        "ESTACION": "BELISARIO",
+        "ANIO": 2021,
+        "DIAS_VALIDOS": 357,
+        "DIAS_SOBRE_15": 100,
+        "PCT_SOBRE_15": 28.0112,
+        "DIAS_SOBRE_25": 0,
+        "PCT_SOBRE_25": 0.0
+      },
+      {
+        "ESTACION": "BELISARIO",
+        "ANIO": 2022,
+        "DIAS_VALIDOS": 348,
+        "DIAS_SOBRE_15": 202,
+        "PCT_SOBRE_15": 58.046,
+        "DIAS_SOBRE_25": 16,
+        "PCT_SOBRE_25": 4.5977
+      },
+      {
+        "ESTACION": "BELISARIO",
+        "ANIO": 2023,
+        "DIAS_VALIDOS": 351,
+        "DIAS_SOBRE_15": 168,
+        "PCT_SOBRE_15": 47.8632,
+        "DIAS_SOBRE_25": 5,
+        "PCT_SOBRE_25": 1.4245
+      },
+      {
+        "ESTACION": "BELISARIO",
+        "ANIO": 2024,
+        "DIAS_VALIDOS": 332,
+        "DIAS_SOBRE_15": 175,
+        "PCT_SOBRE_15": 52.7108,
+        "DIAS_SOBRE_25": 27,
+        "PCT_SOBRE_25": 8.1325
+      },
+      {
+        "ESTACION": "BELISARIO",
+        "ANIO": 2025,
+        "DIAS_VALIDOS": 356,
+        "DIAS_SOBRE_15": 143,
+        "PCT_SOBRE_15": 40.1685,
+        "DIAS_SOBRE_25": 5,
+        "PCT_SOBRE_25": 1.4045
+      },
+      {
+        "ESTACION": "CENTRO",
+        "ANIO": 2021,
+        "DIAS_VALIDOS": 357,
+        "DIAS_SOBRE_15": 107,
+        "PCT_SOBRE_15": 29.972,
+        "DIAS_SOBRE_25": 0,
+        "PCT_SOBRE_25": 0.0
+      },
+      {
+        "ESTACION": "CENTRO",
+        "ANIO": 2022,
+        "DIAS_VALIDOS": 346,
+        "DIAS_SOBRE_15": 193,
+        "PCT_SOBRE_15": 55.7803,
+        "DIAS_SOBRE_25": 16,
+        "PCT_SOBRE_25": 4.6243
+      },
+      {
+        "ESTACION": "CENTRO",
+        "ANIO": 2023,
+        "DIAS_VALIDOS": 357,
+        "DIAS_SOBRE_15": 167,
+        "PCT_SOBRE_15": 46.7787,
+        "DIAS_SOBRE_25": 6,
+        "PCT_SOBRE_25": 1.6807
+      },
+      {
+        "ESTACION": "CENTRO",
+        "ANIO": 2024,
+        "DIAS_VALIDOS": 341,
+        "DIAS_SOBRE_15": 156,
+        "PCT_SOBRE_15": 45.7478,
+        "DIAS_SOBRE_25": 17,
+        "PCT_SOBRE_25": 4.9853
+      },
+      {
+        "ESTACION": "CENTRO",
+        "ANIO": 2025,
+        "DIAS_VALIDOS": 353,
+        "DIAS_SOBRE_15": 96,
+        "PCT_SOBRE_15": 27.1955,
+        "DIAS_SOBRE_25": 1,
+        "PCT_SOBRE_25": 0.2833
+      }
+    ],
+    "comparacion_validacion_prueba": [
+      {
+        "METRICA": "MAE Persistencia",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 8.92561,
+        "VALIDACION_MINIMO": 8.78528,
+        "VALIDACION_MAXIMO": 9.07894,
+        "PRUEBA_2025": 7.90573,
+        "DIFERENCIA": -1.01989,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "MAE Climatología",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 7.2281,
+        "VALIDACION_MINIMO": 7.18612,
+        "VALIDACION_MAXIMO": 7.29514,
+        "PRUEBA_2025": 6.38497,
+        "DIFERENCIA": -0.84313,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "MAE HGB sección 17",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 6.98682,
+        "VALIDACION_MINIMO": 6.82031,
+        "VALIDACION_MAXIMO": 7.10555,
+        "PRUEBA_2025": 5.89971,
+        "DIFERENCIA": -1.08711,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE Estadístico (regresión lineal)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 7.01448,
+        "VALIDACION_MINIMO": 6.87177,
+        "VALIDACION_MAXIMO": 7.20496,
+        "PRUEBA_2025": 6.13554,
+        "DIFERENCIA": -0.87894,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE LightGBM operativo (principal)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 6.97137,
+        "VALIDACION_MINIMO": 6.80986,
+        "VALIDACION_MAXIMO": 7.08391,
+        "PRUEBA_2025": 5.90084,
+        "DIFERENCIA": -1.07053,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE LightGBM diagnóstico (no operativo)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 6.24914,
+        "VALIDACION_MINIMO": 6.09027,
+        "VALIDACION_MAXIMO": 6.3943,
+        "PRUEBA_2025": 5.20113,
+        "DIFERENCIA": -1.04801,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora puntual del MAE de LightGBM sobre la persistencia (%)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 21.88568,
+        "VALIDACION_MINIMO": 20.08974,
+        "VALIDACION_MAXIMO": 23.59308,
+        "PRUEBA_2025": 25.35992,
+        "DIFERENCIA": 3.47424,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora P10 del MAE de LightGBM sobre la persistencia (%)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 20.27266,
+        "VALIDACION_MINIMO": 17.86136,
+        "VALIDACION_MAXIMO": 22.70731,
+        "PRUEBA_2025": 24.00553,
+        "DIFERENCIA": 3.73288,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora puntual del MAE de LightGBM sobre la climatología (%)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 3.54923,
+        "VALIDACION_MINIMO": 1.42229,
+        "VALIDACION_MAXIMO": 5.45847,
+        "PRUEBA_2025": 7.58235,
+        "DIFERENCIA": 4.03313,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora P10 del MAE de LightGBM sobre la climatología (%)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 2.33887,
+        "VALIDACION_MINIMO": 0.32757,
+        "VALIDACION_MAXIMO": 3.95052,
+        "PRUEBA_2025": 6.0907,
+        "DIFERENCIA": 3.75183,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Pérdida del diagnóstico al operativo (MAE, µg/m3)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 0.72223,
+        "VALIDACION_MINIMO": 0.68961,
+        "VALIDACION_MAXIMO": 0.75748,
+        "PRUEBA_2025": 0.69971,
+        "DIFERENCIA": -0.02252,
+        "FUERA_DEL_RANGO_VALIDACION": false,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Cobertura del ACI al 90 %",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "cerca_de_nominal",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.90447,
+        "VALIDACION_MINIMO": 0.90447,
+        "VALIDACION_MAXIMO": 0.90447,
+        "PRUEBA_2025": 0.92449,
+        "DIFERENCIA": 0.02002,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": true
+      },
+      {
+        "METRICA": "Amplitud media del ACI (µg/m3)",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 27.11518,
+        "VALIDACION_MINIMO": 27.11518,
+        "VALIDACION_MAXIMO": 27.11518,
+        "PRUEBA_2025": 24.53557,
+        "DIFERENCIA": -2.57961,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Brier del modelo para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.2344,
+        "VALIDACION_MINIMO": 0.2344,
+        "VALIDACION_MAXIMO": 0.2344,
+        "PRUEBA_2025": 0.19841,
+        "DIFERENCIA": -0.03599,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la climatología para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.07757,
+        "VALIDACION_MINIMO": 0.07757,
+        "VALIDACION_MAXIMO": 0.07757,
+        "PRUEBA_2025": 0.08649,
+        "DIFERENCIA": 0.00893,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la persistencia para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.37247,
+        "VALIDACION_MINIMO": 0.37247,
+        "VALIDACION_MAXIMO": 0.37247,
+        "PRUEBA_2025": 0.45023,
+        "DIFERENCIA": 0.07776,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "F1 del modelo para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.66846,
+        "VALIDACION_MINIMO": 0.66846,
+        "VALIDACION_MAXIMO": 0.66846,
+        "PRUEBA_2025": 0.5814,
+        "DIFERENCIA": -0.08706,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": true
+      },
+      {
+        "METRICA": "F1 de la persistencia para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.61033,
+        "VALIDACION_MINIMO": 0.61033,
+        "VALIDACION_MAXIMO": 0.61033,
+        "PRUEBA_2025": 0.46352,
+        "DIFERENCIA": -0.14681,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Precisión del modelo para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.58539,
+        "VALIDACION_MINIMO": 0.58539,
+        "VALIDACION_MAXIMO": 0.58539,
+        "PRUEBA_2025": 0.52817,
+        "DIFERENCIA": -0.05723,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Exhaustividad del modelo para 15 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.779,
+        "VALIDACION_MINIMO": 0.779,
+        "VALIDACION_MAXIMO": 0.779,
+        "PRUEBA_2025": 0.64655,
+        "DIFERENCIA": -0.13245,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Brier del modelo para 25 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.03749,
+        "VALIDACION_MINIMO": 0.03749,
+        "VALIDACION_MAXIMO": 0.03749,
+        "PRUEBA_2025": 0.01037,
+        "DIFERENCIA": -0.02713,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la climatología para 25 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": -0.02523,
+        "VALIDACION_MINIMO": -0.02523,
+        "VALIDACION_MAXIMO": -0.02523,
+        "PRUEBA_2025": -0.02419,
+        "DIFERENCIA": 0.00104,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la persistencia para 25 µg/m3",
+        "HORIZONTE": "D+1 (24 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.32619,
+        "VALIDACION_MINIMO": 0.32619,
+        "VALIDACION_MAXIMO": 0.32619,
+        "PRUEBA_2025": 0.39873,
+        "DIFERENCIA": 0.07254,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE Persistencia",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 9.26118,
+        "VALIDACION_MINIMO": 9.17585,
+        "VALIDACION_MAXIMO": 9.41745,
+        "PRUEBA_2025": 8.07438,
+        "DIFERENCIA": -1.1868,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "MAE Climatología",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 7.22256,
+        "VALIDACION_MINIMO": 7.17326,
+        "VALIDACION_MAXIMO": 7.2962,
+        "PRUEBA_2025": 6.3698,
+        "DIFERENCIA": -0.85275,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "MAE HGB sección 17",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 7.12728,
+        "VALIDACION_MINIMO": 6.97394,
+        "VALIDACION_MAXIMO": 7.22029,
+        "PRUEBA_2025": 6.00568,
+        "DIFERENCIA": -1.1216,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE Estadístico (regresión lineal)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 7.14013,
+        "VALIDACION_MINIMO": 7.01409,
+        "VALIDACION_MAXIMO": 7.275,
+        "PRUEBA_2025": 6.19152,
+        "DIFERENCIA": -0.94861,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE LightGBM operativo (principal)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 7.08963,
+        "VALIDACION_MINIMO": 6.95903,
+        "VALIDACION_MAXIMO": 7.16822,
+        "PRUEBA_2025": 6.01154,
+        "DIFERENCIA": -1.07809,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "MAE LightGBM diagnóstico (no operativo)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 6.33645,
+        "VALIDACION_MINIMO": 6.12301,
+        "VALIDACION_MAXIMO": 6.51053,
+        "PRUEBA_2025": 5.25174,
+        "DIFERENCIA": -1.08471,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora puntual del MAE de LightGBM sobre la persistencia (%)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 23.44238,
+        "VALIDACION_MINIMO": 22.00186,
+        "VALIDACION_MAXIMO": 24.16593,
+        "PRUEBA_2025": 25.54804,
+        "DIFERENCIA": 2.10566,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora P10 del MAE de LightGBM sobre la persistencia (%)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 21.54592,
+        "VALIDACION_MINIMO": 19.72608,
+        "VALIDACION_MAXIMO": 22.78694,
+        "PRUEBA_2025": 24.05559,
+        "DIFERENCIA": 2.50967,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora puntual del MAE de LightGBM sobre la climatología (%)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 1.83925,
+        "VALIDACION_MINIMO": 0.44088,
+        "VALIDACION_MAXIMO": 3.32268,
+        "PRUEBA_2025": 5.62445,
+        "DIFERENCIA": 3.7852,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Mejora P10 del MAE de LightGBM sobre la climatología (%)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 0.68593,
+        "VALIDACION_MINIMO": -0.59006,
+        "VALIDACION_MAXIMO": 2.12248,
+        "PRUEBA_2025": 4.13504,
+        "DIFERENCIA": 3.44912,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "Pérdida del diagnóstico al operativo (MAE, µg/m3)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 3,
+        "VALIDACION": 0.75318,
+        "VALIDACION_MINIMO": 0.6311,
+        "VALIDACION_MAXIMO": 0.83602,
+        "PRUEBA_2025": 0.7598,
+        "DIFERENCIA": 0.00662,
+        "FUERA_DEL_RANGO_VALIDACION": false,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Cobertura del ACI al 90 %",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "cerca_de_nominal",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.90343,
+        "VALIDACION_MINIMO": 0.90343,
+        "VALIDACION_MAXIMO": 0.90343,
+        "PRUEBA_2025": 0.92548,
+        "DIFERENCIA": 0.02206,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": true
+      },
+      {
+        "METRICA": "Amplitud media del ACI (µg/m3)",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 27.33548,
+        "VALIDACION_MINIMO": 27.33548,
+        "VALIDACION_MAXIMO": 27.33548,
+        "PRUEBA_2025": 24.91281,
+        "DIFERENCIA": -2.42268,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Brier del modelo para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.24522,
+        "VALIDACION_MINIMO": 0.24522,
+        "VALIDACION_MAXIMO": 0.24522,
+        "PRUEBA_2025": 0.20841,
+        "DIFERENCIA": -0.03681,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la climatología para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.03687,
+        "VALIDACION_MINIMO": 0.03687,
+        "VALIDACION_MAXIMO": 0.03687,
+        "PRUEBA_2025": 0.03765,
+        "DIFERENCIA": 0.00078,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la persistencia para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.40891,
+        "VALIDACION_MINIMO": 0.40891,
+        "VALIDACION_MAXIMO": 0.40891,
+        "PRUEBA_2025": 0.47602,
+        "DIFERENCIA": 0.06711,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "F1 del modelo para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.64937,
+        "VALIDACION_MINIMO": 0.64937,
+        "VALIDACION_MAXIMO": 0.64937,
+        "PRUEBA_2025": 0.54158,
+        "DIFERENCIA": -0.10779,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": true
+      },
+      {
+        "METRICA": "F1 de la persistencia para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.56716,
+        "VALIDACION_MINIMO": 0.56716,
+        "VALIDACION_MAXIMO": 0.56716,
+        "PRUEBA_2025": 0.4086,
+        "DIFERENCIA": -0.15856,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Precisión del modelo para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.56416,
+        "VALIDACION_MINIMO": 0.56416,
+        "VALIDACION_MAXIMO": 0.56416,
+        "PRUEBA_2025": 0.53361,
+        "DIFERENCIA": -0.03055,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Exhaustividad del modelo para 15 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "informativo",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.76489,
+        "VALIDACION_MINIMO": 0.76489,
+        "VALIDACION_MAXIMO": 0.76489,
+        "PRUEBA_2025": 0.54978,
+        "DIFERENCIA": -0.21511,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": null
+      },
+      {
+        "METRICA": "Brier del modelo para 25 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "menor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.03952,
+        "VALIDACION_MINIMO": 0.03952,
+        "VALIDACION_MAXIMO": 0.03952,
+        "PRUEBA_2025": 0.01116,
+        "DIFERENCIA": -0.02836,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      },
+      {
+        "METRICA": "BSS frente a la climatología para 25 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": -0.05817,
+        "VALIDACION_MINIMO": -0.05817,
+        "VALIDACION_MAXIMO": -0.05817,
+        "PRUEBA_2025": -0.09983,
+        "DIFERENCIA": -0.04166,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": true
+      },
+      {
+        "METRICA": "BSS frente a la persistencia para 25 µg/m3",
+        "HORIZONTE": "D+2 (48 h)",
+        "SENTIDO": "mayor_es_mejor",
+        "N_VALORES_VALIDACION": 1,
+        "VALIDACION": 0.27428,
+        "VALIDACION_MINIMO": 0.27428,
+        "VALIDACION_MAXIMO": 0.27428,
+        "PRUEBA_2025": 0.35547,
+        "DIFERENCIA": 0.08119,
+        "FUERA_DEL_RANGO_VALIDACION": true,
+        "EMPEORA_EN_2025": false
+      }
+    ]
+  },
+  "hallazgos_registrados_en_2025": [
+    "2025 D+2 (48 h): BSS > 0 pero el intervalo incluye 0: no se afirma mejora"
+  ],
+  "archivos_generados": {
+    "reports/auditoria/entrenamiento_final_y_horas_evaluadas_prueba_2025.csv": {
+      "sha256": "7144e66434d3b2b1ad9d46649e53476f17f658bd6dc496e12c4d542619cb351a",
+      "bytes": 455
+    },
+    "models/lightgbm_operativo_D1_entrenado_2021_2024.joblib": {
+      "sha256": "5cfc7c39d083742da57087e94d5f7dda3a950a7d2f2fd1340e78b9c6fa80c5a8",
+      "bytes": 650440
+    },
+    "models/lightgbm_diagnostico_D1_entrenado_2021_2024.joblib": {
+      "sha256": "44d4337153b4846d246479f94f3d585ad1767a00c9222c6f40d83cfdf6f7355c",
+      "bytes": 652177
+    },
+    "models/hgb_contraste_D1_entrenado_2021_2024.joblib": {
+      "sha256": "2c4ad5b70f715299a20e215ff808bb203cac4aee2ae64602f797b77583291e87",
+      "bytes": 444630
+    },
+    "models/estadistico_ols_D1_entrenado_2021_2024.joblib": {
+      "sha256": "f7690aefe15cc620facc20d5c719ddda01cc5a6b3dddb49343b926fe1ec024eb",
+      "bytes": 3244
+    },
+    "models/climatologia_D1_entrenada_2021_2024.joblib": {
+      "sha256": "c3f1e24aeaf72a5db8e7159bf194aa7d984c09fd2e77d87926519cce1474720a",
+      "bytes": 8137
+    },
+    "models/lightgbm_operativo_D2_entrenado_2021_2024.joblib": {
+      "sha256": "c16098cd55bf38052eb8417c2f9efbd2991ac13897f63eb718c0c6e0e7580cd9",
+      "bytes": 651374
+    },
+    "models/lightgbm_diagnostico_D2_entrenado_2021_2024.joblib": {
+      "sha256": "6d12451b13a02c11f0a4c2c4764416e69b14de8f736f386ec0287a3378e7c706",
+      "bytes": 651710
+    },
+    "models/hgb_contraste_D2_entrenado_2021_2024.joblib": {
+      "sha256": "27c432f85c17fdbe64705f9cbf5d4b95798cfa46fd004c7cf92f107327c4d046",
+      "bytes": 447145
+    },
+    "models/estadistico_ols_D2_entrenado_2021_2024.joblib": {
+      "sha256": "76b659331412faa4a5e0d5a1b5cb420289f6865923a6c232225cf9bd126b726b",
+      "bytes": 3244
+    },
+    "models/climatologia_D2_entrenada_2021_2024.joblib": {
+      "sha256": "1197b598077589ef2dc47b1ee9b99b35353e0f709e9c2dbec6706dee7688bd20",
+      "bytes": 8137
+    },
+    "reports/auditoria/errores_mae_rmse_todos_los_metodos_prueba_2025.csv": {
+      "sha256": "6557ac2bd3eafddeb356a88b45de4249788e76a7bcacb665621b44907cfced38",
+      "bytes": 2606
+    },
+    "reports/auditoria/mejora_p10_modelos_vs_referencias_prueba_2025.csv": {
+      "sha256": "810e2302f9994aae14684c3d09a8f679c9ba0937572b2169b02a23ba047cff01",
+      "bytes": 1307
+    },
+    "reports/auditoria/mejora_lightgbm_por_estacion_prueba_2025.csv": {
+      "sha256": "14984fb4755628d415a0deadcdeadabd5861fcdf97984bcbf6f05f1b20810431",
+      "bytes": 589
+    },
+    "reports/auditoria/contraste_hipotesis_prueba_2025.csv": {
+      "sha256": "aa707f22a3c74f2814741f9d961276d70afaaaab6866909c163409583c79af2b",
+      "bytes": 436
+    },
+    "reports/auditoria/perdida_diagnostico_a_operativo_prueba_2025.csv": {
+      "sha256": "4c68fe9eadef29d6aa1924338d973eda1aa49c7c8f4ac18dc37874da7083fcb3",
+      "bytes": 454
+    },
+    "reports/auditoria/cobertura_amplitud_intervalos_90_prueba_2025.csv": {
+      "sha256": "b82e79e17c866389ff98f681b2cc0760a070bcca9d4f737657e34d947d6ca007",
+      "bytes": 995
+    },
+    "reports/auditoria/predicciones_horarias_con_intervalos_prueba_2025.csv": {
+      "sha256": "b961dcad6b24e9d60bf89601d16119e2eaa8499dba8dc30f4bb8fca75aa953fb",
+      "bytes": 7889231
+    },
+    "reports/auditoria/probabilidades_diarias_excedencia_prueba_2025.csv": {
+      "sha256": "81fd7e04fb8213ad8139b7698abbc78d2f350acf9d92dfb9e1285d90a04f252a",
+      "bytes": 329215
+    },
+    "reports/auditoria/metricas_excedencia_15_y_25_por_estacion_horizonte_prueba_2025.csv": {
+      "sha256": "4f00bedfb5acfbf28ec813efd7c267edc7a85ff5042c84a43021b19c216ec4ba",
+      "bytes": 1631
+    },
+    "reports/auditoria/bss_f1_excedencia_15_y_25_agrupado_prueba_2025.csv": {
+      "sha256": "95fd2d4ae3713beb7173d306b1441c27b2293f1b7cfdbcce1cdaed7e8e18fb16",
+      "bytes": 1235
+    },
+    "reports/auditoria/regimen_dias_sobre_15_y_25_por_anio_estacion_prueba_2025.csv": {
+      "sha256": "5c5588b62d943c80e8914400c74bfe7bf0dbeb0c0eacfdcf711c06cf91272638",
+      "bytes": 472
+    },
+    "reports/auditoria/eventos_15_y_25_por_estacion_horizonte_prueba_2025.csv": {
+      "sha256": "9b177d1c0c74ac8f55709b4b0f7d1e19a25a10785c4531dae87ae56730d66abe",
+      "bytes": 265
+    },
+    "reports/auditoria/curva_fiabilidad_15_prueba_2025.csv": {
+      "sha256": "82e2669f99b9bcc624ff710921ad16bbf2c19f2cc70c3bbeebc63ebd2b12231c",
+      "bytes": 474
+    },
+    "reports/auditoria/comparacion_validacion_vs_prueba_prueba_2025.csv": {
+      "sha256": "7b08cab37cb50c517ee16447a01146bacc3d7dbecb9494fce304e846331ca47e",
+      "bytes": 5576
+    },
+    "reports/figures/g14_mae_por_metodo_prueba_2025.png": {
+      "sha256": "d8319692bbcbf906a5856bc0ed497a014e8e42785c6faded9fc42cc6e37a1fed",
+      "bytes": 66301
+    },
+    "reports/figures/g14_serie_con_intervalo_prueba_2025.png": {
+      "sha256": "1dbd7d77ef898a8ec90ba31c47c716377bfe87c8be533360d50153b0415ce4c8",
+      "bytes": 300584
+    },
+    "reports/figures/g14_cobertura_intervalos_prueba_2025.png": {
+      "sha256": "989ec008c55e5b2558cb65fa9935eccfa2647598b9b0874a6c1eb76c74498477",
+      "bytes": 47120
+    },
+    "reports/figures/g14_validacion_vs_prueba.png": {
+      "sha256": "568805e60cd46a17ef4ca3556916e307613c1e5e89942f0a80920f4fc95cee9a",
+      "bytes": 44424
+    },
+    "reports/figures/g14_curva_fiabilidad_15_prueba_2025.png": {
+      "sha256": "50f0561ca17030d374f8dbdf662ad3599d449f45897ee0a8c9781033d99fd6a0",
+      "bytes": 67912
+    }
+  },
+  "limitaciones": [
+    "2025 tuvo menos días sobre 15 µg/m3 que los años de validación (el más bajo de la serie en Centro): el F1, la cobertura y el BSS se evalúan en un régimen distinto del de calibración.",
+    "El nivel de 25 µg/m3 tiene muy pocos eventos en 2025: sus cifras son descriptivas.",
+    "X se fijó con el HGB y Z con LightGBM (M-03); la hipótesis de 2025 se evalúa con LightGBM.",
+    "La calibración de 2025 usa los residuos del pliegue 2024; para las emisiones de los primeros días del año faltan 1 o 2 residuos diarios aún no conocidos (M-09)."
+  ]
+}

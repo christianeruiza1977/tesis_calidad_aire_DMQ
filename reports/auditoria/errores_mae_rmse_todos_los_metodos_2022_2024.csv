@@ -1,0 +1,109 @@
+HORIZONTE,ANIO_VALIDACION,ESTACION,METODO,HORAS,MAE,RMSE
+D+1 (24 h),2022,BELISARIO,Persistencia,8245,9.14368,11.9714
+D+1 (24 h),2022,CENTRO,Persistencia,8133,9.0142,11.78051
+D+1 (24 h),2022,PROMEDIO,Persistencia,16378,9.07894,11.87595
+D+1 (24 h),2022,BELISARIO,Climatología,8245,7.33339,9.65554
+D+1 (24 h),2022,CENTRO,Climatología,8133,7.03885,9.33388
+D+1 (24 h),2022,PROMEDIO,Climatología,16378,7.18612,9.49471
+D+1 (24 h),2022,BELISARIO,HGB sección 17,8245,7.22996,9.62503
+D+1 (24 h),2022,CENTRO,HGB sección 17,8133,6.98114,9.24095
+D+1 (24 h),2022,PROMEDIO,HGB sección 17,16378,7.10555,9.43299
+D+1 (24 h),2022,BELISARIO,Estadístico (regresión lineal),8245,7.25042,9.58465
+D+1 (24 h),2022,CENTRO,Estadístico (regresión lineal),8133,7.1595,9.4769
+D+1 (24 h),2022,PROMEDIO,Estadístico (regresión lineal),16378,7.20496,9.53077
+D+1 (24 h),2022,BELISARIO,LightGBM operativo (principal),8245,7.21799,9.62387
+D+1 (24 h),2022,CENTRO,LightGBM operativo (principal),8133,6.94984,9.20175
+D+1 (24 h),2022,PROMEDIO,LightGBM operativo (principal),16378,7.08391,9.41281
+D+1 (24 h),2022,BELISARIO,LightGBM diagnóstico (no operativo),8245,6.6122,8.98176
+D+1 (24 h),2022,CENTRO,LightGBM diagnóstico (no operativo),8133,6.1764,8.41728
+D+1 (24 h),2022,PROMEDIO,LightGBM diagnóstico (no operativo),16378,6.3943,8.69952
+D+1 (24 h),2023,BELISARIO,Persistencia,8385,9.41988,12.83647
+D+1 (24 h),2023,CENTRO,Persistencia,8508,8.40537,11.15324
+D+1 (24 h),2023,PROMEDIO,Persistencia,16893,8.91262,11.99485
+D+1 (24 h),2023,BELISARIO,Climatología,8385,7.68004,10.08283
+D+1 (24 h),2023,CENTRO,Climatología,8508,6.72603,8.73135
+D+1 (24 h),2023,PROMEDIO,Climatología,16893,7.20304,9.40709
+D+1 (24 h),2023,BELISARIO,HGB sección 17,8385,7.16014,9.64339
+D+1 (24 h),2023,CENTRO,HGB sección 17,8508,6.48047,8.4909
+D+1 (24 h),2023,PROMEDIO,HGB sección 17,16893,6.82031,9.06715
+D+1 (24 h),2023,BELISARIO,Estadístico (regresión lineal),8385,7.23515,9.57682
+D+1 (24 h),2023,CENTRO,Estadístico (regresión lineal),8508,6.5084,8.44138
+D+1 (24 h),2023,PROMEDIO,Estadístico (regresión lineal),16893,6.87177,9.0091
+D+1 (24 h),2023,BELISARIO,LightGBM operativo (principal),8385,7.1264,9.56469
+D+1 (24 h),2023,CENTRO,LightGBM operativo (principal),8508,6.49332,8.47262
+D+1 (24 h),2023,PROMEDIO,LightGBM operativo (principal),16893,6.80986,9.01865
+D+1 (24 h),2023,BELISARIO,LightGBM diagnóstico (no operativo),8385,6.38022,8.95369
+D+1 (24 h),2023,CENTRO,LightGBM diagnóstico (no operativo),8508,5.80033,7.81002
+D+1 (24 h),2023,PROMEDIO,LightGBM diagnóstico (no operativo),16893,6.09027,8.38185
+D+1 (24 h),2024,BELISARIO,Persistencia,8047,9.06305,12.0388
+D+1 (24 h),2024,CENTRO,Persistencia,8053,8.50751,11.17392
+D+1 (24 h),2024,PROMEDIO,Persistencia,16100,8.78528,11.60636
+D+1 (24 h),2024,BELISARIO,Climatología,8047,7.68083,10.11243
+D+1 (24 h),2024,CENTRO,Climatología,8053,6.90945,8.91773
+D+1 (24 h),2024,PROMEDIO,Climatología,16100,7.29514,9.51508
+D+1 (24 h),2024,BELISARIO,HGB sección 17,8047,7.31593,9.68859
+D+1 (24 h),2024,CENTRO,HGB sección 17,8053,6.75326,8.77535
+D+1 (24 h),2024,PROMEDIO,HGB sección 17,16100,7.0346,9.23197
+D+1 (24 h),2024,BELISARIO,Estadístico (regresión lineal),8047,7.27668,9.51912
+D+1 (24 h),2024,CENTRO,Estadístico (regresión lineal),8053,6.65669,8.57291
+D+1 (24 h),2024,PROMEDIO,Estadístico (regresión lineal),16100,6.96669,9.04602
+D+1 (24 h),2024,BELISARIO,LightGBM operativo (principal),8047,7.30635,9.70044
+D+1 (24 h),2024,CENTRO,LightGBM operativo (principal),8053,6.73433,8.74065
+D+1 (24 h),2024,PROMEDIO,LightGBM operativo (principal),16100,7.02034,9.22055
+D+1 (24 h),2024,BELISARIO,LightGBM diagnóstico (no operativo),8047,6.70708,9.05996
+D+1 (24 h),2024,CENTRO,LightGBM diagnóstico (no operativo),8053,5.81864,7.82784
+D+1 (24 h),2024,PROMEDIO,LightGBM diagnóstico (no operativo),16100,6.26286,8.4439
+D+2 (48 h),2022,BELISARIO,Persistencia,8224,9.42294,12.28525
+D+2 (48 h),2022,CENTRO,Persistencia,8155,9.41196,12.20931
+D+2 (48 h),2022,PROMEDIO,Persistencia,16379,9.41745,12.24728
+D+2 (48 h),2022,BELISARIO,Climatología,8224,7.30746,9.62082
+D+2 (48 h),2022,CENTRO,Climatología,8155,7.03907,9.32923
+D+2 (48 h),2022,PROMEDIO,Climatología,16379,7.17326,9.47503
+D+2 (48 h),2022,BELISARIO,HGB sección 17,8224,7.36705,9.7321
+D+2 (48 h),2022,CENTRO,HGB sección 17,8155,7.07353,9.40309
+D+2 (48 h),2022,PROMEDIO,HGB sección 17,16379,7.22029,9.56759
+D+2 (48 h),2022,BELISARIO,Estadístico (regresión lineal),8224,7.34253,9.66472
+D+2 (48 h),2022,CENTRO,Estadístico (regresión lineal),8155,7.20746,9.55981
+D+2 (48 h),2022,PROMEDIO,Estadístico (regresión lineal),16379,7.275,9.61227
+D+2 (48 h),2022,BELISARIO,LightGBM operativo (principal),8224,7.28033,9.63329
+D+2 (48 h),2022,CENTRO,LightGBM operativo (principal),8155,7.00295,9.2873
+D+2 (48 h),2022,PROMEDIO,LightGBM operativo (principal),16379,7.14164,9.46029
+D+2 (48 h),2022,BELISARIO,LightGBM diagnóstico (no operativo),8224,6.73352,9.07367
+D+2 (48 h),2022,CENTRO,LightGBM diagnóstico (no operativo),8155,6.28754,8.54578
+D+2 (48 h),2022,PROMEDIO,LightGBM diagnóstico (no operativo),16379,6.51053,8.80972
+D+2 (48 h),2023,BELISARIO,Persistencia,8371,9.69585,13.17076
+D+2 (48 h),2023,CENTRO,Persistencia,8506,8.65585,11.41385
+D+2 (48 h),2023,PROMEDIO,Persistencia,16877,9.17585,12.29231
+D+2 (48 h),2023,BELISARIO,Climatología,8371,7.68086,10.08744
+D+2 (48 h),2023,CENTRO,Climatología,8506,6.71554,8.72017
+D+2 (48 h),2023,PROMEDIO,Climatología,16877,7.1982,9.4038
+D+2 (48 h),2023,BELISARIO,HGB sección 17,8371,7.28289,9.71022
+D+2 (48 h),2023,CENTRO,HGB sección 17,8506,6.66499,8.68878
+D+2 (48 h),2023,PROMEDIO,HGB sección 17,16877,6.97394,9.1995
+D+2 (48 h),2023,BELISARIO,Estadístico (regresión lineal),8371,7.38993,9.68231
+D+2 (48 h),2023,CENTRO,Estadístico (regresión lineal),8506,6.63825,8.57935
+D+2 (48 h),2023,PROMEDIO,Estadístico (regresión lineal),16877,7.01409,9.13083
+D+2 (48 h),2023,BELISARIO,LightGBM operativo (principal),8371,7.24816,9.68057
+D+2 (48 h),2023,CENTRO,LightGBM operativo (principal),8506,6.66989,8.67056
+D+2 (48 h),2023,PROMEDIO,LightGBM operativo (principal),16877,6.95903,9.17557
+D+2 (48 h),2023,BELISARIO,LightGBM diagnóstico (no operativo),8371,6.42163,8.98408
+D+2 (48 h),2023,CENTRO,LightGBM diagnóstico (no operativo),8506,5.82439,7.83861
+D+2 (48 h),2023,PROMEDIO,LightGBM diagnóstico (no operativo),16877,6.12301,8.41134
+D+2 (48 h),2024,BELISARIO,Persistencia,8017,9.54859,12.59045
+D+2 (48 h),2024,CENTRO,Persistencia,8014,8.83189,11.60325
+D+2 (48 h),2024,PROMEDIO,Persistencia,16031,9.19024,12.09685
+D+2 (48 h),2024,BELISARIO,Climatología,8017,7.65047,10.05359
+D+2 (48 h),2024,CENTRO,Climatología,8014,6.94194,8.97241
+D+2 (48 h),2024,PROMEDIO,Climatología,16031,7.2962,9.513
+D+2 (48 h),2024,BELISARIO,HGB sección 17,8017,7.44681,9.79335
+D+2 (48 h),2024,CENTRO,HGB sección 17,8014,6.9284,8.98616
+D+2 (48 h),2024,PROMEDIO,HGB sección 17,16031,7.1876,9.38976
+D+2 (48 h),2024,BELISARIO,Estadístico (regresión lineal),8017,7.44676,9.68434
+D+2 (48 h),2024,CENTRO,Estadístico (regresión lineal),8014,6.81585,8.79635
+D+2 (48 h),2024,PROMEDIO,Estadístico (regresión lineal),16031,7.1313,9.24034
+D+2 (48 h),2024,BELISARIO,LightGBM operativo (principal),8017,7.4438,9.78769
+D+2 (48 h),2024,CENTRO,LightGBM operativo (principal),8014,6.89264,8.95455
+D+2 (48 h),2024,PROMEDIO,LightGBM operativo (principal),16031,7.16822,9.37112
+D+2 (48 h),2024,BELISARIO,LightGBM diagnóstico (no operativo),8017,6.78681,9.17861
+D+2 (48 h),2024,CENTRO,LightGBM diagnóstico (no operativo),8014,5.96479,8.05624
+D+2 (48 h),2024,PROMEDIO,LightGBM diagnóstico (no operativo),16031,6.3758,8.61742

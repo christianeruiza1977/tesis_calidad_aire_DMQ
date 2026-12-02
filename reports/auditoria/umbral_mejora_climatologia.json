@@ -1,0 +1,173 @@
+{
+  "fecha_generacion": "2026-11-12 15:11:34",
+  "margen_z_pct": 0.0,
+  "candidato_antes_de_redondear_pct": -0.5901,
+  "rama_de_decision": "C: candidato <= 0; no se demuestra superioridad sobre la climatología (se reporta la diferencia, sin tolerancia)",
+  "peor_caso": {
+    "horizonte": "D+2 (48 h)",
+    "anio_validacion": 2022,
+    "mejora_p10_pct": -0.5901
+  },
+  "regla": "Z = redondeo hacia abajo de (minimo entre anios y horizontes del percentil 10 de la mejora del MAE sobre la climatologia - descuento); si Z <= 0 se fija en 0",
+  "referencia": "climatologia: promedio de PM2.5 por estacion x mes x hora del dia, solo con el entrenamiento de cada pliegue",
+  "modelo_evaluado": "LightGBM operativo (modelo principal, seccion 21)",
+  "hiperparametros_modelo": {
+    "objective": "l1",
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "random_state": 42,
+    "deterministic": true,
+    "force_row_wise": true,
+    "n_jobs": 4,
+    "verbose": -1,
+    "num_leaves": 31,
+    "learning_rate": 0.03,
+    "n_estimators": 600,
+    "min_child_samples": 200
+  },
+  "anios_validacion": [
+    2022,
+    2023,
+    2024
+  ],
+  "anio_prueba_no_utilizado": 2025,
+  "horizontes": {
+    "D+1 (24 h)": 2,
+    "D+2 (48 h)": 3
+  },
+  "gap_horas": 48,
+  "bootstrap": {
+    "remuestras": 1000,
+    "bloque_dias": 7,
+    "percentil": 10,
+    "semilla": 43
+  },
+  "descuento_puntos": 0.0,
+  "redondeo_puntos": 1,
+  "referencia_x_pct": 15.0,
+  "huella_sha256_archivo_x": "a624f813275b8b1f145ae3a17bfd68622cd3f454b8417d547a96a124da4bd638",
+  "huella_sha256_protocolo_18": "c0d2308b41b92102a91d90edc9ebf991360bcdfa34613759dcfc7b9c521d01db",
+  "huella_sha256_datos_modelado": "97a6e490de405729a797d07feb5bfd788c8377ea7edf6808e22d859ba40a56fc",
+  "filas_datos_modelado": 70128,
+  "resumen_mejora_vs_climatologia": [
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2022,
+      "HORAS_EVALUADAS": 16378,
+      "MAE_MODELO": 7.0839,
+      "MAE_REFERENCIA": 7.1861,
+      "MEJORA_PCT": 1.4223,
+      "MEJORA_P10_PCT": 0.3276
+    },
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2023,
+      "HORAS_EVALUADAS": 16893,
+      "MAE_MODELO": 6.8099,
+      "MAE_REFERENCIA": 7.203,
+      "MEJORA_PCT": 5.4585,
+      "MEJORA_P10_PCT": 3.9505
+    },
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2024,
+      "HORAS_EVALUADAS": 16100,
+      "MAE_MODELO": 7.0203,
+      "MAE_REFERENCIA": 7.2951,
+      "MEJORA_PCT": 3.7669,
+      "MEJORA_P10_PCT": 2.7385
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2022,
+      "HORAS_EVALUADAS": 16379,
+      "MAE_MODELO": 7.1416,
+      "MAE_REFERENCIA": 7.1733,
+      "MEJORA_PCT": 0.4409,
+      "MEJORA_P10_PCT": -0.5901
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2023,
+      "HORAS_EVALUADAS": 16877,
+      "MAE_MODELO": 6.959,
+      "MAE_REFERENCIA": 7.1982,
+      "MEJORA_PCT": 3.3227,
+      "MEJORA_P10_PCT": 2.1225
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2024,
+      "HORAS_EVALUADAS": 16031,
+      "MAE_MODELO": 7.1682,
+      "MAE_REFERENCIA": 7.2962,
+      "MEJORA_PCT": 1.7542,
+      "MEJORA_P10_PCT": 0.5254
+    }
+  ],
+  "contraste_hgb_vs_climatologia": [
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2022,
+      "HORAS_EVALUADAS": 16378,
+      "MAE_MODELO": 7.1056,
+      "MAE_REFERENCIA": 7.1861,
+      "MEJORA_PCT": 1.1212,
+      "MEJORA_P10_PCT": 0.0349
+    },
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2023,
+      "HORAS_EVALUADAS": 16893,
+      "MAE_MODELO": 6.8203,
+      "MAE_REFERENCIA": 7.203,
+      "MEJORA_PCT": 5.3135,
+      "MEJORA_P10_PCT": 3.7725
+    },
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2024,
+      "HORAS_EVALUADAS": 16100,
+      "MAE_MODELO": 7.0346,
+      "MAE_REFERENCIA": 7.2951,
+      "MEJORA_PCT": 3.5715,
+      "MEJORA_P10_PCT": 2.6187
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2022,
+      "HORAS_EVALUADAS": 16379,
+      "MAE_MODELO": 7.2203,
+      "MAE_REFERENCIA": 7.1733,
+      "MEJORA_PCT": -0.6556,
+      "MEJORA_P10_PCT": -1.6347
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2023,
+      "HORAS_EVALUADAS": 16877,
+      "MAE_MODELO": 6.9739,
+      "MAE_REFERENCIA": 7.1982,
+      "MEJORA_PCT": 3.1155,
+      "MEJORA_P10_PCT": 1.9314
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2024,
+      "HORAS_EVALUADAS": 16031,
+      "MAE_MODELO": 7.1876,
+      "MAE_REFERENCIA": 7.2962,
+      "MEJORA_PCT": 1.4885,
+      "MEJORA_P10_PCT": 0.2117
+    }
+  ],
+  "versiones": {
+    "python": "3.14.3",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0"
+  }
+}

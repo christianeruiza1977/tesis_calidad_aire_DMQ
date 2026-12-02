@@ -1,0 +1,216 @@
+{
+  "fecha_consolidacion_original": "2026-10-24 20:13:29",
+  "reejecucion": {
+    "fecha": "2026-11-12 19:01:59",
+    "fuentes_con_fila_nueva": [],
+    "extracciones_con_fila_nueva": [],
+    "excel_en_disco_distinto_del_inventario": [
+      {
+        "VARIABLE": "CO",
+        "SHA256_REGISTRADO": "6e48a9d6683726ea71168440d38aeb5bffcf07361f417ed69e06106762f2ebea",
+        "SHA256_EN_DISCO": "064cc9e66eb9eef38aad0aaf860667d2d1ead06002c25ebfa0063d9d537dcdde",
+        "TAMANO_REGISTRADO": 9359019,
+        "TAMANO_EN_DISCO": 7321918
+      }
+    ],
+    "nota": "Los inventarios de fuentes y extracción conservan la procedencia original si el SHA-256 coincide"
+  },
+  "archivo_base": "data/processed/consolidated/calidad_aire_centro_belisario_2021_2025_horaria_validada.csv",
+  "estaciones": [
+    "BELISARIO",
+    "CENTRO"
+  ],
+  "periodo": {
+    "inicio": "2021-01-01 00:00:00",
+    "fin": "2025-12-31 23:00:00"
+  },
+  "frecuencia": "h",
+  "zona_horaria_fuente": "America/Guayaquil (UTC-5)",
+  "tolerancia_alineacion_s": 300.0,
+  "particion": {
+    "ENTRENAMIENTO": "2021-2024",
+    "PRUEBA": "2025"
+  },
+  "filas": 87648,
+  "variables_analiticas": [
+    "CO",
+    "DIR",
+    "HUM",
+    "LLU",
+    "NO2",
+    "O3",
+    "PM2.5",
+    "PRE",
+    "RS",
+    "SO2",
+    "TMP",
+    "VEL"
+  ],
+  "variables_excluidas": [
+    "IUV",
+    "PM10"
+  ],
+  "qaqc": {
+    "rangos_fisicos": {
+      "CO": [
+        0,
+        50
+      ],
+      "NO2": [
+        0,
+        1000
+      ],
+      "O3": [
+        0,
+        1000
+      ],
+      "SO2": [
+        0,
+        1000
+      ],
+      "PM2.5": [
+        0,
+        1000
+      ],
+      "PM10": [
+        0,
+        1000
+      ],
+      "HUM": [
+        0,
+        100
+      ],
+      "TMP": [
+        -5,
+        40
+      ],
+      "VEL": [
+        0,
+        40
+      ],
+      "DIR": [
+        0,
+        360
+      ],
+      "RS": [
+        0,
+        1400
+      ],
+      "LLU": [
+        0,
+        500
+      ],
+      "IUV": [
+        0,
+        20
+      ],
+      "PRE": [
+        650,
+        800
+      ]
+    },
+    "saltos_maximos": {
+      "HUM": 30,
+      "TMP": 10,
+      "VEL": 20,
+      "RS": 300,
+      "LLU": 100,
+      "IUV": 5
+    },
+    "factor_mad": 7,
+    "factor_mad_spike": 4,
+    "percentiles": [
+      0.005,
+      0.995
+    ],
+    "horas_direccion_fija": 6,
+    "anio_fin_umbrales": 2024
+  },
+  "fuentes": [
+    {
+      "ARCHIVO": "CO.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/CO.rar",
+      "SHA256": "82d1b61aee2efd4ae7f407cba84a141d9da2ae5011c44d82951225c3f746fd0c"
+    },
+    {
+      "ARCHIVO": "DIR.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/DIR.rar",
+      "SHA256": "e822cea4ba9be0e2dcf1479e0e3e3f5828e969c9c295fee371d8b8a1e3c13d73"
+    },
+    {
+      "ARCHIVO": "HUM.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/HUM.rar",
+      "SHA256": "67593fd765e99baf0657f917a6154f966f8470c712d71747d20fdcac28f7f0f4"
+    },
+    {
+      "ARCHIVO": "IUV.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/IUV.rar",
+      "SHA256": "93a9ca9a73c942ca30c73bbab6b427e9cca3c11aeb90e3a32877129d614942c3"
+    },
+    {
+      "ARCHIVO": "LLU.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/LLU.rar",
+      "SHA256": "f7b59a16649e2c5292602393a7dc4418957e918eb3caa2a7d1742e47bb40c850"
+    },
+    {
+      "ARCHIVO": "NO2.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/NO2.rar",
+      "SHA256": "70f5faedb44a6a2604cd70183647da644da98ca911e747fad9c0562ea0a01eec"
+    },
+    {
+      "ARCHIVO": "O3.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/O3.rar",
+      "SHA256": "4c28e660a50e4291179747aaa77f4c17aa048abbc4a13a15f39c0caab97af22c"
+    },
+    {
+      "ARCHIVO": "PM10.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/PM10.rar",
+      "SHA256": "631f3c739b7fb837b30dbddebdca068c42baef4e553066f63b738ee6774b6a9a"
+    },
+    {
+      "ARCHIVO": "PM2.5.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/PM2.5.rar",
+      "SHA256": "f8ff5b9c7add7cc2767b12003f7bca2b50ba12e2d2a6bb2fe539e9f297094245"
+    },
+    {
+      "ARCHIVO": "PRE.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/PRE.rar",
+      "SHA256": "023957294e77547e6bef3cfc03372f7d683036cf5ab32675365e9b30bdaae4ea"
+    },
+    {
+      "ARCHIVO": "RS.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/RS.rar",
+      "SHA256": "63666dc504985691f15600f06ea159bdcc0591ea38eee08c7a752bf5ed9c4f34"
+    },
+    {
+      "ARCHIVO": "SO2.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/SO2.rar",
+      "SHA256": "c3d86d2f4e355e31fee1b46f59f07bc48eb9cca46645546c1b4b0d5717f6f085"
+    },
+    {
+      "ARCHIVO": "TMP.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/TMP.rar",
+      "SHA256": "dc3dcf90d6670ef209865ccbb42159db1593537d12094fd93db1882a3c09e2ee"
+    },
+    {
+      "ARCHIVO": "VEL.rar",
+      "URL": "https://datosambiente.quito.gob.ec/datos/VEL.rar",
+      "SHA256": "a2d5433857eb113b212fb0f1cb0c76e479b7347b4e998f5c39492a696260231a"
+    },
+    {
+      "ARCHIVO": "Marco_QAQC_REMMAQ.pdf",
+      "URL": "https://datosambiente.quito.gob.ec/datos/Marco_QAQC_REMMAQ.pdf",
+      "SHA256": "fae0d4507095a4875180665ee74eb34fc8625394e26211339c5014309120704f"
+    }
+  ],
+  "versiones": {
+    "python": "3.14.3",
+    "pandas": "3.1.1",
+    "numpy": "2.5.4"
+  },
+  "versiones_consolidacion_original": {
+    "python": "3.14.3",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}

@@ -1,0 +1,7 @@
+MODELO,REFERENCIA,PEOR_P10_PCT,MEJOR_P10_PCT,MEJORA_PUNTUAL_PROMEDIO_PCT
+LightGBM operativo (principal),Climatología,-0.5901,3.9505,2.6942
+HGB sección 17 (contraste),Climatología,-1.6347,3.7725,2.3257
+Estadístico (regresión lineal),Climatología,-2.1059,3.3734,2.0398
+LightGBM operativo (principal),Persistencia,17.8614,22.7869,22.664
+HGB sección 17 (con el que se fijó X),Persistencia,17.64,22.69,22.3783
+Estadístico (regresión lineal),Persistencia,18.7147,22.0967,22.1587

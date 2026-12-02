@@ -1,0 +1,97 @@
+{
+  "fecha_generacion": "2026-10-24 20:06:08",
+  "umbral_x_pct": 15.0,
+  "regla": "X = redondeo hacia abajo de (minimo entre anios y horizontes del percentil 10 de la mejora del MAE sobre la persistencia - descuento)",
+  "anios_validacion": [
+    2022,
+    2023,
+    2024
+  ],
+  "anio_prueba_no_utilizado": 2025,
+  "horizontes": {
+    "D+1 (24 h)": 2,
+    "D+2 (48 h)": 3
+  },
+  "gap_horas": 48,
+  "hiperparametros_gb": {
+    "loss": "absolute_error",
+    "learning_rate": 0.05,
+    "max_iter": 300,
+    "max_depth": 6,
+    "min_samples_leaf": 50,
+    "l2_regularization": 1.0,
+    "early_stopping": false,
+    "random_state": 42
+  },
+  "bootstrap": {
+    "remuestras": 1000,
+    "bloque_dias": 7,
+    "percentil": 10,
+    "semilla": 42
+  },
+  "descuento_puntos": 0.0,
+  "redondeo_puntos": 5,
+  "huella_sha256_datos_modelado": "97a6e490de405729a797d07feb5bfd788c8377ea7edf6808e22d859ba40a56fc",
+  "filas_datos_modelado": 70128,
+  "resumen_mejora": [
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2022,
+      "HORAS_EVALUADAS": 16378,
+      "MAE_MODELO": 7.11,
+      "MAE_PERSISTENCIA": 9.08,
+      "MEJORA_PCT": 21.74,
+      "MEJORA_P10_PCT": 20.24
+    },
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2023,
+      "HORAS_EVALUADAS": 16893,
+      "MAE_MODELO": 6.82,
+      "MAE_PERSISTENCIA": 8.91,
+      "MEJORA_PCT": 23.48,
+      "MEJORA_P10_PCT": 22.62
+    },
+    {
+      "HORIZONTE": "D+1 (24 h)",
+      "ANIO_VALIDACION": 2024,
+      "HORAS_EVALUADAS": 16100,
+      "MAE_MODELO": 7.03,
+      "MAE_PERSISTENCIA": 8.79,
+      "MEJORA_PCT": 19.93,
+      "MEJORA_P10_PCT": 17.64
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2022,
+      "HORAS_EVALUADAS": 16379,
+      "MAE_MODELO": 7.22,
+      "MAE_PERSISTENCIA": 9.42,
+      "MEJORA_PCT": 23.33,
+      "MEJORA_P10_PCT": 21.29
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2023,
+      "HORAS_EVALUADAS": 16877,
+      "MAE_MODELO": 6.97,
+      "MAE_PERSISTENCIA": 9.18,
+      "MEJORA_PCT": 24.0,
+      "MEJORA_P10_PCT": 22.69
+    },
+    {
+      "HORIZONTE": "D+2 (48 h)",
+      "ANIO_VALIDACION": 2024,
+      "HORAS_EVALUADAS": 16031,
+      "MAE_MODELO": 7.19,
+      "MAE_PERSISTENCIA": 9.19,
+      "MEJORA_PCT": 21.79,
+      "MEJORA_P10_PCT": 19.46
+    }
+  ],
+  "versiones": {
+    "python": "3.14.3",
+    "pandas": "3.0.6",
+    "numpy": "2.5.4"
+  }
+}

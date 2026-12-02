@@ -1,0 +1,17 @@
+[
+  {
+    "fecha_hora": "2026-11-12 19:01:42",
+    "evento": "verificación previa superada; todavía no se lee ninguna fila de 2025",
+    "sha256_notebook_sin_salidas": "22260a1bb5ab94e7dd5eace613ecb4413d9a00f7412451fd05b655a508613580"
+  },
+  {
+    "fecha_hora": "2026-11-12 19:01:42",
+    "evento": "lectura de 2025: se construyen las muestras del año de prueba",
+    "sha256_notebook_sin_salidas": "22260a1bb5ab94e7dd5eace613ecb4413d9a00f7412451fd05b655a508613580"
+  },
+  {
+    "fecha_hora": "2026-11-12 19:01:57",
+    "evento": "fin de la evaluación: tablas, figuras y modelos guardados",
+    "sha256_notebook_sin_salidas": "22260a1bb5ab94e7dd5eace613ecb4413d9a00f7412451fd05b655a508613580"
+  }
+]

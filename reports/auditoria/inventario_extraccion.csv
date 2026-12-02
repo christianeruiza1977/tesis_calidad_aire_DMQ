@@ -1,0 +1,15 @@
+VARIABLE,ARCHIVO_RAR,ARCHIVO_EXCEL,ESTADO,TAMANO_BYTES,SHA256_EXCEL,HOJAS
+CO,CO.rar,data/interim/extraidos/CO/CO.xlsx,ya extraído,9359019,6e48a9d6683726ea71168440d38aeb5bffcf07361f417ed69e06106762f2ebea,LIMPIO
+DIR,DIR.rar,data/interim/extraidos/DIR/DIR.xlsx,ya extraído,12143316,12db83435c6a14377a5424f5210c6f8983361532bfe79df2f69a103f5b94ed71,LIMPIO
+HUM,HUM.rar,data/interim/extraidos/HUM/HUM.xlsx,ya extraído,11202472,cd7acd80d7dbedd2a0335a0c94220525f7d526db17b85c4f361415d1b3cca137,LIMPIO
+IUV,IUV.rar,data/interim/extraidos/IUV/IUV.xlsx,ya extraído,1218260,6decaa9a57057e35078259569dbb11f42ab5397bb48c1dde4437c3aa927c7053,LIMPIO
+LLU,LLU.rar,data/interim/extraidos/LLU/LLU.xlsx,ya extraído,6665800,7514d53ca72f93e2e97419dcaa1092844046048f0194eb08c4c8e840dc191b03,LIMPIO
+NO2,NO2.rar,data/interim/extraidos/NO2/NO2.xlsx,ya extraído,10314599,f9e1bef8867c46cdf744fef30466a5f480a2f51478c9faa67a8e0a7b71331cf6,LIMPIO
+O3,O3.rar,data/interim/extraidos/O3/O3.xlsx,ya extraído,12191301,04a51ccd3ca80dbf997e27ba95004e54e3faa8e94a73cb71f3b681c266fa5a35,LIMPIO
+PM10,PM10.rar,data/interim/extraidos/PM10/PM10.xlsx,ya extraído,5237892,019aef61d15e6d78b65f303e4541f913c311306f1d2893f1edf66c749b6f7fdb,LIMPIO
+PM2.5,PM2.5.rar,data/interim/extraidos/PM2.5/PM2.5.xlsx,ya extraído,10196962,63d65569919431d1bf144bb0017ee44d472263c27e274be5f3ea96d8c595d66f,LIMPIO
+PRE,PRE.rar,data/interim/extraidos/PRE/PRE.xlsx,ya extraído,10870318,8b008ccbe194e3f94776414aef151a5d14ae6d5b1b395ea3de882184282964d1,LIMPIO
+RS,RS.rar,data/interim/extraidos/RS/RS.xlsx,ya extraído,8574951,b9d42eb0a3cbc907e1318168183e5b982c4bf9120e17286dc972d76e833da671,LIMPIO
+SO2,SO2.rar,data/interim/extraidos/SO2/SO2.xlsx,ya extraído,11410745,9444fb4b0cfdff3b9d21b08b24127b26777990c559fc36d3702489bba2f58600,LIMPIO
+TMP,TMP.rar,data/interim/extraidos/TMP/TMP.xlsx,ya extraído,10759248,358d565c6fe355e2d0619b6e43c1d3d3e9acbe92b4c45ce36389623b29cbdb9e,LIMPIO
+VEL,VEL.rar,data/interim/extraidos/VEL/VEL.xlsx,ya extraído,9944093,d0c4fbb86aa6c9dfd42b8af2ca5155a2c4dc86d966a99b32b37c11b163f46dc4,LIMPIO

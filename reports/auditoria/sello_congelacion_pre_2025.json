@@ -1,0 +1,51 @@
+{
+  "fecha_hora_sello": "2026-11-12 18:34:14",
+  "descripcion": "SHA-256 de los archivos que fijan la evaluacion unica de 2025. No se evalua, ajusta ni elige nada con 2025.",
+  "anio_prueba_no_utilizado": 2025,
+  "archivos": {
+    "umbral_mejora_persistencia.json": {
+      "ruta": "reports/auditoria/umbral_mejora_persistencia.json",
+      "sha256": "a624f813275b8b1f145ae3a17bfd68622cd3f454b8417d547a96a124da4bd638",
+      "bytes": 2483
+    },
+    "umbral_mejora_climatologia.json": {
+      "ruta": "reports/auditoria/umbral_mejora_climatologia.json",
+      "sha256": "2fa761d0a843ca2f39f761af95c5b2002c70a2dd279af4dd909a96802a1b3578",
+      "bytes": 4947
+    },
+    "configuracion_etapa2_congelada.json": {
+      "ruta": "reports/auditoria/configuracion_etapa2_congelada.json",
+      "sha256": "491164294d08c1e3185e50d217055d576d781222303b9ba215b74ef17c111cca",
+      "bytes": 9644
+    },
+    "residuos_calibracion_pliegue_2024_para_evaluacion_posterior.csv": {
+      "ruta": "reports/auditoria/residuos_calibracion_pliegue_2024_para_evaluacion_posterior.csv",
+      "sha256": "98b37a89cb5a80c953844247ad37e798512275a38fac1032742622b49ea9334b",
+      "bytes": 1876967
+    },
+    "requirements.lock.txt": {
+      "ruta": "requirements.lock.txt",
+      "sha256": "0cb55e0f5a290fcb4f2a41ba1a180e8e5047615495099cf648543d59283cda56",
+      "bytes": 2797
+    },
+    "requirements.txt": {
+      "ruta": "requirements.txt",
+      "sha256": "c942a61677e28af52c8b1d82ee246d5ced6d84fc4cdbdef77429bc1439059859",
+      "bytes": 1015
+    },
+    "base_consolidada": {
+      "ruta": "data/processed/consolidated/calidad_aire_centro_belisario_2021_2025_horaria_validada.csv",
+      "sha256": "0faa74b9b41ae74998a7b4420bf79df564ca48c25949eaf727967b85f9adf1fd",
+      "bytes": 24346540
+    }
+  },
+  "notebook_sin_salidas": {
+    "estado": "sellado",
+    "ruta": "notebooks/Project_CalidadAire_final_v3.ipynb",
+    "sha256": "bc3a1dded078b4ef87bc40a3de98aebe764bf3d5b4fa0bdd5fbe8b6e62d3f964",
+    "celdas_codigo_y_markdown": 145,
+    "criterio": "SHA-256 del JSON [{tipo, texto}] de las celdas de codigo y markdown, sin salidas ni metadatos",
+    "fecha_hora_sello_notebook": "2026-11-12 18:35:09"
+  },
+  "hallazgos_de_validacion": []
+}

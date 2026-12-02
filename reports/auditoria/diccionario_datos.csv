@@ -1,0 +1,53 @@
+COLUMNA,DESCRIPCION,UNIDAD
+ESTACION,Estación REMMAQ (nombre normalizado),-
+HORA,"Hora normalizada, hora local America/Guayaquil (UTC-5)",-
+ANIO,Año de HORA,-
+PARTICION,ENTRENAMIENTO (<= 2024) o PRUEBA (2025),-
+CO_RAW,Monóxido de carbono: valor original de la fuente,mg/m3
+CO,Monóxido de carbono: valor validado (nulo si falta o fue invalidado),mg/m3
+CO_VALIDO,Monóxido de carbono: True si hay valor validado,-
+CO_MOTIVO,"Monóxido de carbono: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+DIR_RAW,Dirección del viento: valor original de la fuente,grados
+DIR,Dirección del viento: valor validado (nulo si falta o fue invalidado),grados
+DIR_VALIDO,Dirección del viento: True si hay valor validado,-
+DIR_MOTIVO,"Dirección del viento: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+HUM_RAW,Humedad relativa: valor original de la fuente,%
+HUM,Humedad relativa: valor validado (nulo si falta o fue invalidado),%
+HUM_VALIDO,Humedad relativa: True si hay valor validado,-
+HUM_MOTIVO,"Humedad relativa: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+LLU_RAW,Precipitación: valor original de la fuente,mm
+LLU,Precipitación: valor validado (nulo si falta o fue invalidado),mm
+LLU_VALIDO,Precipitación: True si hay valor validado,-
+LLU_MOTIVO,"Precipitación: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+NO2_RAW,Dióxido de nitrógeno: valor original de la fuente,ug/m3
+NO2,Dióxido de nitrógeno: valor validado (nulo si falta o fue invalidado),ug/m3
+NO2_VALIDO,Dióxido de nitrógeno: True si hay valor validado,-
+NO2_MOTIVO,"Dióxido de nitrógeno: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+O3_RAW,Ozono: valor original de la fuente,ug/m3
+O3,Ozono: valor validado (nulo si falta o fue invalidado),ug/m3
+O3_VALIDO,Ozono: True si hay valor validado,-
+O3_MOTIVO,"Ozono: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+PM2.5_RAW,Material particulado fino: valor original de la fuente,ug/m3
+PM2.5,Material particulado fino: valor validado (nulo si falta o fue invalidado),ug/m3
+PM2.5_VALIDO,Material particulado fino: True si hay valor validado,-
+PM2.5_MOTIVO,"Material particulado fino: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+PRE_RAW,Presión atmosférica: valor original de la fuente,hPa
+PRE,Presión atmosférica: valor validado (nulo si falta o fue invalidado),hPa
+PRE_VALIDO,Presión atmosférica: True si hay valor validado,-
+PRE_MOTIVO,"Presión atmosférica: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+RS_RAW,Radiación solar: valor original de la fuente,W/m2
+RS,Radiación solar: valor validado (nulo si falta o fue invalidado),W/m2
+RS_VALIDO,Radiación solar: True si hay valor validado,-
+RS_MOTIVO,"Radiación solar: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+SO2_RAW,Dióxido de azufre: valor original de la fuente,ug/m3
+SO2,Dióxido de azufre: valor validado (nulo si falta o fue invalidado),ug/m3
+SO2_VALIDO,Dióxido de azufre: True si hay valor validado,-
+SO2_MOTIVO,"Dióxido de azufre: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+TMP_RAW,Temperatura del aire: valor original de la fuente,grados C
+TMP,Temperatura del aire: valor validado (nulo si falta o fue invalidado),grados C
+TMP_VALIDO,Temperatura del aire: True si hay valor validado,-
+TMP_MOTIVO,"Temperatura del aire: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-
+VEL_RAW,Velocidad del viento: valor original de la fuente,m/s
+VEL,Velocidad del viento: valor validado (nulo si falta o fue invalidado),m/s
+VEL_VALIDO,Velocidad del viento: True si hay valor validado,-
+VEL_MOTIVO,"Velocidad del viento: OK, SIN_MEDICION, CONFLICTO_DUPLICADO o criterios QA/QC",-

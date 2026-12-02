@@ -1,0 +1,13 @@
+MODELO,REFERENCIA,HORIZONTE,ANIO_PRUEBA,HORAS_EVALUADAS,MAE_MODELO,MAE_REFERENCIA,MEJORA_PCT,MEJORA_P10_PCT
+LightGBM operativo (principal),Persistencia,D+1 (24 h),2025,16786,5.90084,7.90573,25.35992,24.00553
+LightGBM operativo (principal),Persistencia,D+2 (48 h),2025,16798,6.01154,8.07438,25.54804,24.05559
+LightGBM operativo (principal),Climatología,D+1 (24 h),2025,16786,5.90084,6.38497,7.58235,6.0907
+LightGBM operativo (principal),Climatología,D+2 (48 h),2025,16798,6.01154,6.3698,5.62445,4.13504
+HGB sección 17 (contraste),Persistencia,D+1 (24 h),2025,16786,5.89971,7.90573,25.37427,23.98359
+HGB sección 17 (contraste),Persistencia,D+2 (48 h),2025,16798,6.00568,8.07438,25.62057,24.05811
+HGB sección 17 (contraste),Climatología,D+1 (24 h),2025,16786,5.89971,6.38497,7.60012,6.10711
+HGB sección 17 (contraste),Climatología,D+2 (48 h),2025,16798,6.00568,6.3698,5.71638,4.24263
+Estadístico (regresión lineal),Persistencia,D+1 (24 h),2025,16786,6.13554,7.90573,22.39121,20.84208
+Estadístico (regresión lineal),Persistencia,D+2 (48 h),2025,16798,6.19152,8.07438,23.31901,21.72573
+Estadístico (regresión lineal),Climatología,D+1 (24 h),2025,16786,6.13554,6.38497,3.90655,2.64745
+Estadístico (regresión lineal),Climatología,D+2 (48 h),2025,16798,6.19152,6.3698,2.79892,1.52542

@@ -1,0 +1,37 @@
+METODO,HORIZONTE,ANIO_VALIDACION,ESTACION,HORAS,COBERTURA,AMPLITUD_MEDIA,DENTRO_DE_85_95
+ACI (principal),D+1 (24 h),2023,BELISARIO,8385,0.91258,28.65081,True
+ACI (principal),D+1 (24 h),2023,CENTRO,8508,0.91361,26.27778,True
+ACI (principal),D+1 (24 h),2023,PROMEDIO,16893,0.9131,27.46429,True
+ACI (principal),D+1 (24 h),2024,BELISARIO,8047,0.89835,27.94932,True
+ACI (principal),D+1 (24 h),2024,CENTRO,8053,0.89246,25.54834,True
+ACI (principal),D+1 (24 h),2024,PROMEDIO,16100,0.8954,26.74883,True
+ACI (principal),D+1 (24 h),2023-2024 agrupados,BELISARIO,16432,0.90561,28.30728,True
+ACI (principal),D+1 (24 h),2023-2024 agrupados,CENTRO,16561,0.90333,25.92308,True
+ACI (principal),D+1 (24 h),2023-2024 agrupados,PROMEDIO,32993,0.90447,27.11518,True
+ACI (principal),D+2 (48 h),2023,BELISARIO,8371,0.90945,28.79359,True
+ACI (principal),D+2 (48 h),2023,CENTRO,8506,0.91347,26.63934,True
+ACI (principal),D+2 (48 h),2023,PROMEDIO,16877,0.91146,27.71646,True
+ACI (principal),D+2 (48 h),2024,BELISARIO,8017,0.89797,28.04068,True
+ACI (principal),D+2 (48 h),2024,CENTRO,8014,0.89194,25.82789,True
+ACI (principal),D+2 (48 h),2024,PROMEDIO,16031,0.89495,26.93429,True
+ACI (principal),D+2 (48 h),2023-2024 agrupados,BELISARIO,16388,0.90383,28.42527,True
+ACI (principal),D+2 (48 h),2023-2024 agrupados,CENTRO,16520,0.90303,26.2457,True
+ACI (principal),D+2 (48 h),2023-2024 agrupados,PROMEDIO,32908,0.90343,27.33548,True
+Conforme dividido (estático),D+1 (24 h),2023,BELISARIO,8385,0.90089,27.77523,True
+Conforme dividido (estático),D+1 (24 h),2023,CENTRO,8508,0.92607,27.59457,True
+Conforme dividido (estático),D+1 (24 h),2023,PROMEDIO,16893,0.91348,27.6849,True
+Conforme dividido (estático),D+1 (24 h),2024,BELISARIO,8047,0.89723,27.8645,True
+Conforme dividido (estático),D+1 (24 h),2024,CENTRO,8053,0.88973,25.18653,True
+Conforme dividido (estático),D+1 (24 h),2024,PROMEDIO,16100,0.89348,26.52551,True
+Conforme dividido (estático),D+1 (24 h),2023-2024 agrupados,BELISARIO,16432,0.8991,27.81895,True
+Conforme dividido (estático),D+1 (24 h),2023-2024 agrupados,CENTRO,16561,0.9084,26.42363,True
+Conforme dividido (estático),D+1 (24 h),2023-2024 agrupados,PROMEDIO,32993,0.90375,27.12129,True
+Conforme dividido (estático),D+2 (48 h),2023,BELISARIO,8371,0.89703,27.61604,True
+Conforme dividido (estático),D+2 (48 h),2023,CENTRO,8506,0.92605,27.66348,True
+Conforme dividido (estático),D+2 (48 h),2023,PROMEDIO,16877,0.91154,27.63976,True
+Conforme dividido (estático),D+2 (48 h),2024,BELISARIO,8017,0.89772,27.96405,True
+Conforme dividido (estático),D+2 (48 h),2024,CENTRO,8014,0.88845,25.52493,True
+Conforme dividido (estático),D+2 (48 h),2024,PROMEDIO,16031,0.89308,26.74449,True
+Conforme dividido (estático),D+2 (48 h),2023-2024 agrupados,BELISARIO,16388,0.89736,27.78628,True
+Conforme dividido (estático),D+2 (48 h),2023-2024 agrupados,CENTRO,16520,0.90781,26.62605,True
+Conforme dividido (estático),D+2 (48 h),2023-2024 agrupados,PROMEDIO,32908,0.90259,27.20617,True
