@@ -1,0 +1,30 @@
+# Dependencias del proyecto de calidad del aire (Quito, REMMAQ)
+# Instalar con: pip install -r requirements.txt
+# Este archivo guarda RANGOS minimos permitidos. Las versiones EXACTAS con las que se ejecuto y valido el notebook
+# estan en requirements.lock.txt (pip freeze del .venv). Para reproducir los resultados usar:
+#     pip install -r requirements.lock.txt
+# Requiere además la herramienta UnRAR (WinRAR en Windows o el paquete "unrar" en Linux/macOS).
+# Ejecutado y validado con: Python 3.14.3, pandas 3.1.1, numpy 2.5.4, scikit-learn 1.9.1, lightgbm 4.7.0,
+# statsmodels 0.15.0, matplotlib 3.11.2.
+# Si se cambia la versión de pandas, borrar data/interim/cache/ (las copias .pkl dependen de esa versión).
+
+pandas>=2.2
+numpy>=1.26
+requests>=2.31
+beautifulsoup4>=4.12
+rarfile>=4.1
+openpyxl>=3.1
+matplotlib>=3.8
+
+# Modelado y prototipo (Etapa 2)
+scikit-learn>=1.5
+lightgbm>=4.5
+statsmodels>=0.14
+mapie>=1.0
+streamlit>=1.40
+
+# Entorno de notebooks
+jupyter>=1.0
+ipykernel>=6.29
+nbconvert>=7.16
+nbformat>=5.9
