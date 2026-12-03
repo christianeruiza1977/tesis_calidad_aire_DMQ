@@ -63,7 +63,7 @@ ProjectCalidadAire/
 
    La primera ejecución descarga ~130 MB del portal y lee los Excel (unos 5 minutos). Las siguientes reutilizan los archivos validados por hash.
 
-## Prototipo de consulta (objetivo específico 6)
+## Prototipo de consulta 
 
 Prototipo **experimental** en `prototipo/`. No es un pronóstico en vivo, no es operativo y no debe usarse para decisiones de salud pública. 
 
@@ -78,6 +78,9 @@ Ejecutar desde la raíz del proyecto (con el entorno `.venv` del paso 2 de «Có
 .venv/Scripts/python.exe -m streamlit run prototipo/app_repeticion.py                # app (Linux/macOS: .venv/bin/python)
 .venv/Scripts/python.exe prototipo/demo_reproduccion_dia.py         # demostración
 ```
+
+**Enlace:** Publicado en la plataforma STREAMLIT de acceso público.
+https://tesiscalidadairedmq-zecttazyvmkrjtxwgos4cq.streamlit.app
 
 Nota: El código vive en el notebook y en `prototipo/`.
 
