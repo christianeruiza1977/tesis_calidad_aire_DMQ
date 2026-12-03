@@ -8,7 +8,7 @@ Alcance (prototipo experimental, objetivo específico 6):
 - No es un pronóstico en vivo: el día objetivo debe existir en el archivo de predicciones guardadas.
 
 Uso (desde la raíz del proyecto):
-    .venv\\Scripts\\python.exe prototipo\\demo_reproduccion_dia.py --fecha 2025-01-15
+    .venv\\Scripts\\python.exe prototipo\\demo_reproduccion_dia.py
 """
 from __future__ import annotations
 
